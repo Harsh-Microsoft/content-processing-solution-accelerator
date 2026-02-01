@@ -24,22 +24,22 @@
     jsonpointer "^5.0.0"
     leven "^3.1.0"
 
-"@azure/msal-browser@^4.13.2":
-  version "4.13.2"
-  resolved "https://registry.yarnpkg.com/@azure/msal-browser/-/msal-browser-4.13.2.tgz#122ff03d15a50e7115a7322c91ce63818b8a0c3c"
-  integrity sha512-lS75bF6FYZRwsacKLXc8UYu/jb+gOB7dtZq5938chCvV/zKTFDnzuXxCXhsSUh0p8s/P8ztgbfdueD9lFARQlQ==
+"@azure/msal-browser@^5.1.0":
+  version "5.1.0"
+  resolved "https://registry.yarnpkg.com/@azure/msal-browser/-/msal-browser-5.1.0.tgz#206daca386b18fc86872bd2ce2ce93d5b51137de"
+  integrity sha512-5tZcp1zcALSLJvnxkmJ8MYxLtZzEyq28wX2jSV4Kz2QaHty4eYIb/Pc44DARLfgHD+G9F82k9nD7J89MbFRQxA==
   dependencies:
-    "@azure/msal-common" "15.7.1"
+    "@azure/msal-common" "16.0.3"
 
-"@azure/msal-common@15.7.1":
-  version "15.7.1"
-  resolved "https://registry.yarnpkg.com/@azure/msal-common/-/msal-common-15.7.1.tgz#6f8df5ace9c94d570b5eec1abc6ebdd4e12831f1"
-  integrity sha512-a0eowoYfRfKZEjbiCoA5bPT3IlWRAdGSvi63OU23Hv+X6EI8gbvXCoeqokUceFMoT9NfRUWTJSx5FiuzruqT8g==
+"@azure/msal-common@16.0.3":
+  version "16.0.3"
+  resolved "https://registry.yarnpkg.com/@azure/msal-common/-/msal-common-16.0.3.tgz#30884832f201a56bf35cf5538d618ed4c8c84977"
+  integrity sha512-3aedNnM0CHVuVZ+BqembdZWgovqe96BJ4YxGoIK0+qhoBZQsAhfwXdhjen72K94pkSQHtzlJ7fAq6w7knFZsng==
 
-"@azure/msal-react@^3.0.13":
-  version "3.0.13"
-  resolved "https://registry.yarnpkg.com/@azure/msal-react/-/msal-react-3.0.13.tgz#64053b59d1b363921e61acd46c525b563d19f2be"
-  integrity sha512-g0jk1CXCWVyshSqdaFW0ES8qTXGHiQZlgfnkS+Oxa0eDgw3phdm8I2EChtFiK67OmoQr+HmYPRrg+s8NpvdeRQ==
+"@azure/msal-react@^5.0.3":
+  version "5.0.3"
+  resolved "https://registry.yarnpkg.com/@azure/msal-react/-/msal-react-5.0.3.tgz#f74d0cb4ad2ad1654812984f31d6f1056cae6077"
+  integrity sha512-zz8USqfunXrZKFFG1tcfSlr+84NFMbePASj8NHB9oL0MIXdoWzADRUXkx+gKdB9dP/yDtfpGPOUgUAYGmpjTuw==
 
 "@babel/code-frame@^7.0.0", "@babel/code-frame@^7.10.4", "@babel/code-frame@^7.12.13", "@babel/code-frame@^7.16.0", "@babel/code-frame@^7.25.9", "@babel/code-frame@^7.26.0", "@babel/code-frame@^7.26.2", "@babel/code-frame@^7.8.3":
   version "7.26.2"
@@ -1155,7 +1155,7 @@
     "@babel/plugin-transform-modules-commonjs" "^7.25.9"
     "@babel/plugin-transform-typescript" "^7.25.9"
 
-"@babel/runtime@^7.0.0", "@babel/runtime@^7.1.2", "@babel/runtime@^7.11.2", "@babel/runtime@^7.12.5", "@babel/runtime@^7.16.3", "@babel/runtime@^7.20.6", "@babel/runtime@^7.5.5", "@babel/runtime@^7.7.2", "@babel/runtime@^7.8.4", "@babel/runtime@^7.8.7":
+"@babel/runtime@^7.1.2", "@babel/runtime@^7.11.2", "@babel/runtime@^7.12.5", "@babel/runtime@^7.16.3", "@babel/runtime@^7.20.6", "@babel/runtime@^7.7.2", "@babel/runtime@^7.8.4", "@babel/runtime@^7.8.7":
   version "7.27.1"
   resolved "https://registry.yarnpkg.com/@babel/runtime/-/runtime-7.27.1.tgz#9fce313d12c9a77507f264de74626e87fd0dc541"
   integrity sha512-1x3D2xEk2fRo3PAhwQwu5UubzgiVWSXTBfWpVd2Mx2AzRqJuDJCsgaDVZ7HB5iGzDW1Hl1sWN2mFyKjmR9uAog==
@@ -1353,14 +1353,19 @@
   dependencies:
     eslint-visitor-keys "^3.4.3"
 
-"@eslint-community/eslint-utils@^4.7.0":
-  version "4.7.0"
-  resolved "https://registry.yarnpkg.com/@eslint-community/eslint-utils/-/eslint-utils-4.7.0.tgz#607084630c6c033992a082de6e6fbc1a8b52175a"
-  integrity sha512-dyybb3AcajC7uha6CvhdVRJqaKyn7w2YKqKyAN37NKYgZT36w+iRb0Dymmc5qEJ549c/S31cMMSFd75bteCpCw==
+"@eslint-community/eslint-utils@^4.9.1":
+  version "4.9.1"
+  resolved "https://registry.yarnpkg.com/@eslint-community/eslint-utils/-/eslint-utils-4.9.1.tgz#4e90af67bc51ddee6cdef5284edf572ec376b595"
+  integrity sha512-phrYmNiYppR7znFEdqgfWHXR6NCkZEK7hwWDHZUjit/2/U0r6XvkDl0SYnoM51Hq7FhCGdLDT6zxCCOY1hexsQ==
   dependencies:
     eslint-visitor-keys "^3.4.3"
 
-"@eslint-community/regexpp@^4.10.0", "@eslint-community/regexpp@^4.4.0", "@eslint-community/regexpp@^4.6.1":
+"@eslint-community/regexpp@^4.12.2":
+  version "4.12.2"
+  resolved "https://registry.yarnpkg.com/@eslint-community/regexpp/-/regexpp-4.12.2.tgz#bccdf615bcf7b6e8db830ec0b8d21c9a25de597b"
+  integrity sha512-EriSTlt5OC9/7SXkRSCAhfSxxoSUgBm33OH+IkwbdpgoqsSsUg7y3uh+IICI/Qg4BBWr3U2i39RpmycbxMq4ew==
+
+"@eslint-community/regexpp@^4.4.0", "@eslint-community/regexpp@^4.6.1":
   version "4.12.1"
   resolved "https://registry.npmjs.org/@eslint-community/regexpp/-/regexpp-4.12.1.tgz"
   integrity sha512-CCZCDJuduB9OUkFkY2IgppNZMi2lBQgD2qzwXkEia16cge2pijY/aXi96CJMquDMn3nJdlPV1A5KrJEXwfLNzQ==
@@ -1385,10 +1390,10 @@
   resolved "https://registry.npmjs.org/@eslint/js/-/js-8.57.1.tgz"
   integrity sha512-d9zaMRSTIKDLhctzH12MtXvJKSSUhaHcjV+2Z+GK+EEY7XKpP5yR4x+N3TAcHTcu963nIr+TMcCb4DBCYX1z6Q==
 
-"@eslint/js@^9.30.0":
-  version "9.30.0"
-  resolved "https://registry.yarnpkg.com/@eslint/js/-/js-9.30.0.tgz#c396fa450d5505dd9b7b8846b33f0491aebd9a2d"
-  integrity sha512-Wzw3wQwPvc9sHM+NjakWTcPx11mbZyiYHuwWa/QfZ7cIRX7WK54PSk7bdyXDaoaopUcMatv1zaQvOAAO8hCdww==
+"@eslint/js@^9.39.2":
+  version "9.39.2"
+  resolved "https://registry.yarnpkg.com/@eslint/js/-/js-9.39.2.tgz#2d4b8ec4c3ea13c1b3748e0c97ecd766bdd80599"
+  integrity sha512-q1mjIoW1VX4IvSocvM/vbTiveKC4k9eLrajNEuSsmjymSDEbpGddtpfOoN7YGAqBK3NG+uqo8ia4PDTt8buCYA==
 
 "@floating-ui/core@^1.6.0":
   version "1.6.9"
@@ -1397,10 +1402,10 @@
   dependencies:
     "@floating-ui/utils" "^0.2.9"
 
-"@floating-ui/devtools@0.2.1":
-  version "0.2.1"
-  resolved "https://registry.npmjs.org/@floating-ui/devtools/-/devtools-0.2.1.tgz"
-  integrity sha512-8PHJLbD6VhBh+LJ1uty/Bz30qs02NXCE5u8WpOhSewlYXUWl03GNXknr9AS2yaAWJEQaY27x7eByJs44gODBcw==
+"@floating-ui/devtools@^0.2.3":
+  version "0.2.3"
+  resolved "https://registry.yarnpkg.com/@floating-ui/devtools/-/devtools-0.2.3.tgz#071f069e5a25e6f2a63ed68584a11ff7c9298947"
+  integrity sha512-ZTcxTvgo9CRlP7vJV62yCxdqmahHTGpSTi5QaTDgGoyQq0OyjaVZhUhXv/qdkQFOI3Sxlfmz0XGG4HaZMsDf8Q==
 
 "@floating-ui/dom@^1.6.12":
   version "1.6.13"
@@ -1422,1035 +1427,1030 @@
   dependencies:
     "@swc/helpers" "^0.5.1"
 
-"@fluentui/priority-overflow@^9.1.15":
-  version "9.1.15"
-  resolved "https://registry.yarnpkg.com/@fluentui/priority-overflow/-/priority-overflow-9.1.15.tgz#edce236aa21024ead00dbf6e7c5e4eaa89cd6a1d"
-  integrity sha512-/3jPBBq64hRdA416grVj+ZeMBUIaKZk2S5HiRg7CKCAV1JuyF84Do0rQI6ns8Vb9XOGuc4kurMcL/UEftoEVrg==
+"@fluentui/priority-overflow@^9.2.1":
+  version "9.2.1"
+  resolved "https://registry.yarnpkg.com/@fluentui/priority-overflow/-/priority-overflow-9.2.1.tgz#9987d54d5eba44b29acf60499a156937ef4e52f2"
+  integrity sha512-WH5dv54aEqWo/kKQuADAwjv66W6OUMFllQMjpdkrktQp7pu4JXtmF60iYcp9+iuIX9iCeW01j8gNTU08MQlfIQ==
   dependencies:
     "@swc/helpers" "^0.5.1"
 
-"@fluentui/react-accordion@^9.7.3":
-  version "9.7.3"
-  resolved "https://registry.yarnpkg.com/@fluentui/react-accordion/-/react-accordion-9.7.3.tgz#aca8ce3a62b475dd25005b4d0110008901bb4070"
-  integrity sha512-RgmBfctL41DRMyHjEmTW3+850La6wk+4DziAmY/3ltciO0qjjxra5UxgTQzJGLKbkdRa0/aOfzulCtJqMo4nWg==
+"@fluentui/react-accordion@^9.8.16":
+  version "9.8.16"
+  resolved "https://registry.yarnpkg.com/@fluentui/react-accordion/-/react-accordion-9.8.16.tgz#73428de7eeedc932c33d5b04c994f8d0ea848ad2"
+  integrity sha512-UkgjCyKMy9C+IKFtnovDH8UZO1hebI45KDVViaPchc5oNV3hha9dFevqP8Iisr65muIFZQuloetr5saDvGadxA==
   dependencies:
-    "@fluentui/react-aria" "^9.15.3"
-    "@fluentui/react-context-selector" "^9.2.2"
+    "@fluentui/react-aria" "^9.17.8"
+    "@fluentui/react-context-selector" "^9.2.14"
     "@fluentui/react-icons" "^2.0.245"
-    "@fluentui/react-jsx-runtime" "^9.1.2"
-    "@fluentui/react-motion" "^9.9.0"
-    "@fluentui/react-motion-components-preview" "^0.6.2"
-    "@fluentui/react-shared-contexts" "^9.24.0"
-    "@fluentui/react-tabster" "^9.25.3"
-    "@fluentui/react-theme" "^9.1.24"
-    "@fluentui/react-utilities" "^9.22.0"
-    "@griffel/react" "^1.5.22"
+    "@fluentui/react-jsx-runtime" "^9.3.5"
+    "@fluentui/react-motion" "^9.11.6"
+    "@fluentui/react-motion-components-preview" "^0.15.0"
+    "@fluentui/react-shared-contexts" "^9.26.1"
+    "@fluentui/react-tabster" "^9.26.12"
+    "@fluentui/react-theme" "^9.2.1"
+    "@fluentui/react-utilities" "^9.26.1"
+    "@griffel/react" "^1.5.32"
     "@swc/helpers" "^0.5.1"
 
-"@fluentui/react-alert@9.0.0-beta.124":
-  version "9.0.0-beta.124"
-  resolved "https://registry.npmjs.org/@fluentui/react-alert/-/react-alert-9.0.0-beta.124.tgz"
-  integrity sha512-yFBo3B5H9hnoaXxlkuz8wRz04DEyQ+ElYA/p5p+Vojf19Zuta8DmFZZ6JtWdtxcdnnQ4LvAfC5OYYlzdReozPA==
+"@fluentui/react-alert@9.0.0-beta.132":
+  version "9.0.0-beta.132"
+  resolved "https://registry.yarnpkg.com/@fluentui/react-alert/-/react-alert-9.0.0-beta.132.tgz#c70d48f3d8e894c209596afa05cee85435ab0593"
+  integrity sha512-yIn9Ybx36YBrHIW9epmqr5GXMkSbwI7a1eN/8m710s1aLw38n5P/GF/6t9fyiv/qz9RPMHM6Y/GNTP6/v/Z+9A==
   dependencies:
-    "@fluentui/react-avatar" "^9.6.29"
-    "@fluentui/react-button" "^9.3.83"
+    "@fluentui/react-avatar" "^9.9.14"
+    "@fluentui/react-button" "^9.8.0"
     "@fluentui/react-icons" "^2.0.239"
-    "@fluentui/react-jsx-runtime" "^9.0.39"
-    "@fluentui/react-tabster" "^9.21.5"
-    "@fluentui/react-theme" "^9.1.19"
-    "@fluentui/react-utilities" "^9.18.10"
-    "@griffel/react" "^1.5.22"
+    "@fluentui/react-jsx-runtime" "^9.3.5"
+    "@fluentui/react-tabster" "^9.26.12"
+    "@fluentui/react-theme" "^9.2.1"
+    "@fluentui/react-utilities" "^9.26.1"
+    "@griffel/react" "^1.5.32"
     "@swc/helpers" "^0.5.1"
 
-"@fluentui/react-aria@^9.15.3":
-  version "9.15.3"
-  resolved "https://registry.yarnpkg.com/@fluentui/react-aria/-/react-aria-9.15.3.tgz#56d8606571a6ad8076b67b9dbd1c0a96ce86ac6e"
-  integrity sha512-4M+wrimplTIXpJrxyodHO2y0ncjiERd3EuGMF+LvUWqIYgyEqvShAV3qFrJ1rHKQx0F0k64Sl6dd0W7OuRSARQ==
+"@fluentui/react-aria@^9.17.8":
+  version "9.17.8"
+  resolved "https://registry.yarnpkg.com/@fluentui/react-aria/-/react-aria-9.17.8.tgz#a74266adbf474b7224174348605d72eae10566a0"
+  integrity sha512-u7RIXvQZTX5RKGvbNVSGO/cbbY3n+4c8TMQMRhujU97mpXGoOQR32xy5PfoS+WPXeIlblPqeg/NS20q+9kfWwg==
   dependencies:
     "@fluentui/keyboard-keys" "^9.0.8"
-    "@fluentui/react-jsx-runtime" "^9.1.2"
-    "@fluentui/react-shared-contexts" "^9.24.0"
-    "@fluentui/react-tabster" "^9.25.3"
-    "@fluentui/react-utilities" "^9.22.0"
+    "@fluentui/react-jsx-runtime" "^9.3.5"
+    "@fluentui/react-shared-contexts" "^9.26.1"
+    "@fluentui/react-tabster" "^9.26.12"
+    "@fluentui/react-utilities" "^9.26.1"
     "@swc/helpers" "^0.5.1"
 
-"@fluentui/react-avatar@^9.6.29", "@fluentui/react-avatar@^9.8.5":
-  version "9.8.5"
-  resolved "https://registry.yarnpkg.com/@fluentui/react-avatar/-/react-avatar-9.8.5.tgz#52d09a4a0572f6ec9a2b91434aafbf17b871fbe5"
-  integrity sha512-QJFh3Jy8olD7Qr7klvarMutN7wgps+G0XIwkU7+ydbjhvSf3zaTzRp5H9lkdAIVLKzp6xfJHiRs295/d/CoNhw==
+"@fluentui/react-avatar@^9.9.14":
+  version "9.9.14"
+  resolved "https://registry.yarnpkg.com/@fluentui/react-avatar/-/react-avatar-9.9.14.tgz#7d915051a44e58176716350745a47a5f5d35892d"
+  integrity sha512-jaXnnZ5ubbgzVud3x8D63iHg8zHV1McNc7/XdOwfmkWop/6ve5bWhTP2l/K0ftobXBIkA+kkwhEbhylHaCQz7g==
   dependencies:
-    "@fluentui/react-badge" "^9.3.2"
-    "@fluentui/react-context-selector" "^9.2.2"
+    "@fluentui/react-badge" "^9.4.13"
+    "@fluentui/react-context-selector" "^9.2.14"
     "@fluentui/react-icons" "^2.0.245"
-    "@fluentui/react-jsx-runtime" "^9.1.2"
-    "@fluentui/react-popover" "^9.11.5"
-    "@fluentui/react-shared-contexts" "^9.24.0"
-    "@fluentui/react-tabster" "^9.25.3"
-    "@fluentui/react-theme" "^9.1.24"
-    "@fluentui/react-tooltip" "^9.7.5"
-    "@fluentui/react-utilities" "^9.22.0"
-    "@griffel/react" "^1.5.22"
+    "@fluentui/react-jsx-runtime" "^9.3.5"
+    "@fluentui/react-popover" "^9.13.0"
+    "@fluentui/react-shared-contexts" "^9.26.1"
+    "@fluentui/react-tabster" "^9.26.12"
+    "@fluentui/react-theme" "^9.2.1"
+    "@fluentui/react-tooltip" "^9.9.0"
+    "@fluentui/react-utilities" "^9.26.1"
+    "@griffel/react" "^1.5.32"
     "@swc/helpers" "^0.5.1"
 
-"@fluentui/react-badge@^9.3.2":
-  version "9.3.2"
-  resolved "https://registry.yarnpkg.com/@fluentui/react-badge/-/react-badge-9.3.2.tgz#4ba0a4ae59568d7391571b5b55de617988670f5d"
-  integrity sha512-uMcSRPvb7iU9/8qt2zJiWIikmItfBMdcDEDhGPQzRf+Zp1krzEKSrkDOwF4kEMo+wPoyBWs37RMAAdLuSJPFCA==
+"@fluentui/react-badge@^9.4.13":
+  version "9.4.13"
+  resolved "https://registry.yarnpkg.com/@fluentui/react-badge/-/react-badge-9.4.13.tgz#7a8dfa1075025b07f002b71f1d08f5726cf5fd4f"
+  integrity sha512-rgmjqg99uml+HmA0G1iSHnED2e/P7ZwYX0iGPIQL8HpGG9S/3U/WHXqYgidl7kjmdANcNmdbqDjaU1ntx4+BcA==
   dependencies:
     "@fluentui/react-icons" "^2.0.245"
-    "@fluentui/react-jsx-runtime" "^9.1.2"
-    "@fluentui/react-shared-contexts" "^9.24.0"
-    "@fluentui/react-theme" "^9.1.24"
-    "@fluentui/react-utilities" "^9.22.0"
-    "@griffel/react" "^1.5.22"
+    "@fluentui/react-jsx-runtime" "^9.3.5"
+    "@fluentui/react-shared-contexts" "^9.26.1"
+    "@fluentui/react-theme" "^9.2.1"
+    "@fluentui/react-utilities" "^9.26.1"
+    "@griffel/react" "^1.5.32"
     "@swc/helpers" "^0.5.1"
 
-"@fluentui/react-breadcrumb@^9.2.5":
-  version "9.2.5"
-  resolved "https://registry.yarnpkg.com/@fluentui/react-breadcrumb/-/react-breadcrumb-9.2.5.tgz#5ab8e4e488bc79b175515a8ae9f0aee74f524388"
-  integrity sha512-TQC6Ndx7plnI6g4vvE4HyrySYZuT/vtfx0w+qRdeotanH/eaGMk0UiRrJWknjJSLmmT5ytpTt3H2E4TplsNRcg==
+"@fluentui/react-breadcrumb@^9.3.15":
+  version "9.3.15"
+  resolved "https://registry.yarnpkg.com/@fluentui/react-breadcrumb/-/react-breadcrumb-9.3.15.tgz#44caf0d04942b96a0d875bf4ce9a6208dabb74a4"
+  integrity sha512-7Y5JbgrgUwIJPWcQNohLJUVmIkGsTk8rqjfL0OyBscRRA3hLM9F0KOf4BK3V0u/NokmCglkOvXYgQ3i3PJBp3Q==
   dependencies:
-    "@fluentui/react-aria" "^9.15.3"
-    "@fluentui/react-button" "^9.5.3"
+    "@fluentui/react-aria" "^9.17.8"
+    "@fluentui/react-button" "^9.8.0"
     "@fluentui/react-icons" "^2.0.245"
-    "@fluentui/react-jsx-runtime" "^9.1.2"
-    "@fluentui/react-link" "^9.5.3"
-    "@fluentui/react-shared-contexts" "^9.24.0"
-    "@fluentui/react-tabster" "^9.25.3"
-    "@fluentui/react-theme" "^9.1.24"
-    "@fluentui/react-utilities" "^9.22.0"
-    "@griffel/react" "^1.5.22"
+    "@fluentui/react-jsx-runtime" "^9.3.5"
+    "@fluentui/react-link" "^9.7.2"
+    "@fluentui/react-shared-contexts" "^9.26.1"
+    "@fluentui/react-tabster" "^9.26.12"
+    "@fluentui/react-theme" "^9.2.1"
+    "@fluentui/react-utilities" "^9.26.1"
+    "@griffel/react" "^1.5.32"
     "@swc/helpers" "^0.5.1"
 
-"@fluentui/react-button@^9.3.83", "@fluentui/react-button@^9.5.3":
-  version "9.5.3"
-  resolved "https://registry.yarnpkg.com/@fluentui/react-button/-/react-button-9.5.3.tgz#529eb7dd6ab5db29545c87285378acaddaab269f"
-  integrity sha512-xkP2/+5Mwxk8kCdJkcTgP1yETvk5kKy7dM+QXCIXeOvY2BF4/eEaWTcIYL0rAuytaRPc9uMG285yXjw7gb+lSg==
+"@fluentui/react-button@^9.8.0":
+  version "9.8.0"
+  resolved "https://registry.yarnpkg.com/@fluentui/react-button/-/react-button-9.8.0.tgz#e3db26290bfef2dee099bb75e92497845da6fa4e"
+  integrity sha512-pBkh7lQIHx8lYf5ZxJCOlbzjROT6w3Qw4ufP6f2ImhJCOgvDwSlwKhod++tIhnjYRmN6xIGvhFuFvw6Ju5TsLg==
   dependencies:
     "@fluentui/keyboard-keys" "^9.0.8"
-    "@fluentui/react-aria" "^9.15.3"
+    "@fluentui/react-aria" "^9.17.8"
     "@fluentui/react-icons" "^2.0.245"
-    "@fluentui/react-jsx-runtime" "^9.1.2"
-    "@fluentui/react-shared-contexts" "^9.24.0"
-    "@fluentui/react-tabster" "^9.25.3"
-    "@fluentui/react-theme" "^9.1.24"
-    "@fluentui/react-utilities" "^9.22.0"
-    "@griffel/react" "^1.5.22"
+    "@fluentui/react-jsx-runtime" "^9.3.5"
+    "@fluentui/react-shared-contexts" "^9.26.1"
+    "@fluentui/react-tabster" "^9.26.12"
+    "@fluentui/react-theme" "^9.2.1"
+    "@fluentui/react-utilities" "^9.26.1"
+    "@griffel/react" "^1.5.32"
     "@swc/helpers" "^0.5.1"
 
-"@fluentui/react-card@^9.3.3":
-  version "9.3.3"
-  resolved "https://registry.yarnpkg.com/@fluentui/react-card/-/react-card-9.3.3.tgz#0c31c5507b37f3899d8b7ccfc9d90b2559b8508f"
-  integrity sha512-a2i7unGaEOUHr0Yn4Da2Ul6QlVeX7vlfpyjng25lOIoYbCFB55QiZX8WYyN5mnUDA+maC/nP6xCEUmjYzPongg==
+"@fluentui/react-card@^9.5.9":
+  version "9.5.9"
+  resolved "https://registry.yarnpkg.com/@fluentui/react-card/-/react-card-9.5.9.tgz#ed6c3feb6027dd2aedda99238407d0587d92eb13"
+  integrity sha512-xNO2QmB2uQfyAng/xxI8YvD4O56JpmgVKtK9DLwffkb5Nxt+e0elHIDIIN2wzcGTXLkhlQ61Ou3b3etwCRjZfg==
   dependencies:
     "@fluentui/keyboard-keys" "^9.0.8"
-    "@fluentui/react-jsx-runtime" "^9.1.2"
-    "@fluentui/react-shared-contexts" "^9.24.0"
-    "@fluentui/react-tabster" "^9.25.3"
-    "@fluentui/react-text" "^9.5.2"
-    "@fluentui/react-theme" "^9.1.24"
-    "@fluentui/react-utilities" "^9.22.0"
-    "@griffel/react" "^1.5.22"
+    "@fluentui/react-jsx-runtime" "^9.3.5"
+    "@fluentui/react-shared-contexts" "^9.26.1"
+    "@fluentui/react-tabster" "^9.26.12"
+    "@fluentui/react-text" "^9.6.13"
+    "@fluentui/react-theme" "^9.2.1"
+    "@fluentui/react-utilities" "^9.26.1"
+    "@griffel/react" "^1.5.32"
     "@swc/helpers" "^0.5.1"
 
-"@fluentui/react-carousel@^9.7.5":
-  version "9.7.5"
-  resolved "https://registry.yarnpkg.com/@fluentui/react-carousel/-/react-carousel-9.7.5.tgz#b678dd36342d6f003e1c0aa3d6c4bc5b9c408328"
-  integrity sha512-WFDUjmzELJkAky02qJkweb9jTEZHaMwig5MHeDZKNGHWfFMLS9QJ9XZa7/2nsMg6Z1ttPVJUJYaYOVEfupRqtA==
+"@fluentui/react-carousel@^9.9.1":
+  version "9.9.1"
+  resolved "https://registry.yarnpkg.com/@fluentui/react-carousel/-/react-carousel-9.9.1.tgz#0367f9d8d661cfe5a3e6122d5b1c4bf652391fe4"
+  integrity sha512-C7LtFgxPQutB/Vw03f6jtg51RDgZBrqBwTjzdoXBBi0qPXTFihH1wn57IM5WDhQxgbR5vFrWfiaLO3UwXlpEXg==
   dependencies:
-    "@fluentui/react-aria" "^9.15.3"
-    "@fluentui/react-button" "^9.5.3"
-    "@fluentui/react-context-selector" "^9.2.2"
+    "@fluentui/react-aria" "^9.17.8"
+    "@fluentui/react-button" "^9.8.0"
+    "@fluentui/react-context-selector" "^9.2.14"
     "@fluentui/react-icons" "^2.0.245"
-    "@fluentui/react-jsx-runtime" "^9.1.2"
-    "@fluentui/react-shared-contexts" "^9.24.0"
-    "@fluentui/react-tabster" "^9.25.3"
-    "@fluentui/react-theme" "^9.1.24"
-    "@fluentui/react-tooltip" "^9.7.5"
-    "@fluentui/react-utilities" "^9.22.0"
-    "@griffel/react" "^1.5.22"
+    "@fluentui/react-jsx-runtime" "^9.3.5"
+    "@fluentui/react-shared-contexts" "^9.26.1"
+    "@fluentui/react-tabster" "^9.26.12"
+    "@fluentui/react-theme" "^9.2.1"
+    "@fluentui/react-tooltip" "^9.9.0"
+    "@fluentui/react-utilities" "^9.26.1"
+    "@griffel/react" "^1.5.32"
     "@swc/helpers" "^0.5.1"
     embla-carousel "^8.5.1"
     embla-carousel-autoplay "^8.5.1"
     embla-carousel-fade "^8.5.1"
 
-"@fluentui/react-checkbox@^9.4.5":
-  version "9.4.5"
-  resolved "https://registry.yarnpkg.com/@fluentui/react-checkbox/-/react-checkbox-9.4.5.tgz#367885709f3ad0892412b43ecd3d29ec04ff6d86"
-  integrity sha512-Q+1sGRcEXqyI/XZmjHupDsuqbPDQUXpV679KeQKIW2+Ut/55rXXdwJ4C5+cdTe8F9M2ug3JAN1mCoS184gFYZA==
+"@fluentui/react-checkbox@^9.5.13":
+  version "9.5.13"
+  resolved "https://registry.yarnpkg.com/@fluentui/react-checkbox/-/react-checkbox-9.5.13.tgz#9301d896163de4e11e83708d53b874cb8764f541"
+  integrity sha512-Mgdu2796TMvuUAVKh//OSuB5Meb6Y5SDrY6pwTvozTHxfsXFAXbEwrIGYiwYtg2pUIr3/gL3Pe1o9ptyy0MGxg==
   dependencies:
-    "@fluentui/react-field" "^9.3.5"
+    "@fluentui/react-field" "^9.4.13"
     "@fluentui/react-icons" "^2.0.245"
-    "@fluentui/react-jsx-runtime" "^9.1.2"
-    "@fluentui/react-label" "^9.2.2"
-    "@fluentui/react-shared-contexts" "^9.24.0"
-    "@fluentui/react-tabster" "^9.25.3"
-    "@fluentui/react-theme" "^9.1.24"
-    "@fluentui/react-utilities" "^9.22.0"
-    "@griffel/react" "^1.5.22"
+    "@fluentui/react-jsx-runtime" "^9.3.5"
+    "@fluentui/react-label" "^9.3.13"
+    "@fluentui/react-shared-contexts" "^9.26.1"
+    "@fluentui/react-tabster" "^9.26.12"
+    "@fluentui/react-theme" "^9.2.1"
+    "@fluentui/react-utilities" "^9.26.1"
+    "@griffel/react" "^1.5.32"
     "@swc/helpers" "^0.5.1"
 
-"@fluentui/react-color-picker@^9.1.3":
-  version "9.1.3"
-  resolved "https://registry.yarnpkg.com/@fluentui/react-color-picker/-/react-color-picker-9.1.3.tgz#a15b63d15a236fd9c1c639670257a64505f7c8ec"
-  integrity sha512-Q/OcaAcNq8jLaeZgO4MfDLXrPr3E6VNXtQ+6j55odZCX4iDAbjD84omf8IRjPkGAKm64fI4Rdqb5gSC1q3x+hw==
+"@fluentui/react-color-picker@^9.2.13":
+  version "9.2.13"
+  resolved "https://registry.yarnpkg.com/@fluentui/react-color-picker/-/react-color-picker-9.2.13.tgz#e42efe2c7deb6bb2053a8f81952113e5c2a006de"
+  integrity sha512-wRxWVHKug5fPthP0ta9BZ2geq3z9Fku8QUpWqvwQNpcOthHotJs2bvc7YPEILYZtUk7sF8OX7uAEWrjo5rrX2A==
   dependencies:
     "@ctrl/tinycolor" "^3.3.4"
-    "@fluentui/react-context-selector" "^9.2.2"
-    "@fluentui/react-jsx-runtime" "^9.1.2"
-    "@fluentui/react-shared-contexts" "^9.24.0"
-    "@fluentui/react-tabster" "^9.25.3"
-    "@fluentui/react-theme" "^9.1.24"
-    "@fluentui/react-utilities" "^9.22.0"
-    "@griffel/react" "^1.5.22"
+    "@fluentui/react-context-selector" "^9.2.14"
+    "@fluentui/react-jsx-runtime" "^9.3.5"
+    "@fluentui/react-shared-contexts" "^9.26.1"
+    "@fluentui/react-tabster" "^9.26.12"
+    "@fluentui/react-theme" "^9.2.1"
+    "@fluentui/react-utilities" "^9.26.1"
+    "@griffel/react" "^1.5.32"
     "@swc/helpers" "^0.5.1"
 
-"@fluentui/react-combobox@^9.15.5":
-  version "9.15.5"
-  resolved "https://registry.yarnpkg.com/@fluentui/react-combobox/-/react-combobox-9.15.5.tgz#9f8e586880ba3a5235cdac94916c46d94bc56aaf"
-  integrity sha512-lJ5BUOIYhUW52U7lBT4709HhXUavZSKV2JR5eXMagBHPYDoHkANrzr28Bj99+ByD0Bj/4hq9Gcu+9CSZ0SiTng==
+"@fluentui/react-combobox@^9.16.14":
+  version "9.16.14"
+  resolved "https://registry.yarnpkg.com/@fluentui/react-combobox/-/react-combobox-9.16.14.tgz#43154a70e8a3210880972ee45132066ee2d4e296"
+  integrity sha512-CQLdlxU5qK0XEBRCJuFOo1GTSGd0Ii3uJ/jyYe2B1ID2buiwOfDQDanM3ISuB1gv/Cmi2S6yoRfjMemN8TKykQ==
   dependencies:
     "@fluentui/keyboard-keys" "^9.0.8"
-    "@fluentui/react-aria" "^9.15.3"
-    "@fluentui/react-context-selector" "^9.2.2"
-    "@fluentui/react-field" "^9.3.5"
+    "@fluentui/react-aria" "^9.17.8"
+    "@fluentui/react-context-selector" "^9.2.14"
+    "@fluentui/react-field" "^9.4.13"
     "@fluentui/react-icons" "^2.0.245"
-    "@fluentui/react-jsx-runtime" "^9.1.2"
-    "@fluentui/react-portal" "^9.6.3"
-    "@fluentui/react-positioning" "^9.18.5"
-    "@fluentui/react-shared-contexts" "^9.24.0"
-    "@fluentui/react-tabster" "^9.25.3"
-    "@fluentui/react-theme" "^9.1.24"
-    "@fluentui/react-utilities" "^9.22.0"
-    "@griffel/react" "^1.5.22"
+    "@fluentui/react-jsx-runtime" "^9.3.5"
+    "@fluentui/react-portal" "^9.8.10"
+    "@fluentui/react-positioning" "^9.20.12"
+    "@fluentui/react-shared-contexts" "^9.26.1"
+    "@fluentui/react-tabster" "^9.26.12"
+    "@fluentui/react-theme" "^9.2.1"
+    "@fluentui/react-utilities" "^9.26.1"
+    "@griffel/react" "^1.5.32"
     "@swc/helpers" "^0.5.1"
 
-"@fluentui/react-components@^9.66.5":
-  version "9.66.5"
-  resolved "https://registry.yarnpkg.com/@fluentui/react-components/-/react-components-9.66.5.tgz#8543d793a44fb5d4d563343f29960bc4e9aa5e2e"
-  integrity sha512-/g6xOCiGvXXFNF/6qwBayrqJ+x/LKHMcdm52u2s6ItM6G/grxYI85FCvl4tVCWop+Bkm+8VG8h5IkB+e624y6A==
+"@fluentui/react-components@^9.72.11":
+  version "9.72.11"
+  resolved "https://registry.yarnpkg.com/@fluentui/react-components/-/react-components-9.72.11.tgz#cfa9bc3371c1fc731faf73f634d5b2a88724ab42"
+  integrity sha512-fetbBztVDJLeYREcYsBx2LO2D5svO9emBc4OMC/tRmwKtMPbfu3lIl+81kiyj1+kfK9zzdvFnySGkoAU5RXv0g==
   dependencies:
-    "@fluentui/react-accordion" "^9.7.3"
-    "@fluentui/react-alert" "9.0.0-beta.124"
-    "@fluentui/react-aria" "^9.15.3"
-    "@fluentui/react-avatar" "^9.8.5"
-    "@fluentui/react-badge" "^9.3.2"
-    "@fluentui/react-breadcrumb" "^9.2.5"
-    "@fluentui/react-button" "^9.5.3"
-    "@fluentui/react-card" "^9.3.3"
-    "@fluentui/react-carousel" "^9.7.5"
-    "@fluentui/react-checkbox" "^9.4.5"
-    "@fluentui/react-color-picker" "^9.1.3"
-    "@fluentui/react-combobox" "^9.15.5"
-    "@fluentui/react-dialog" "^9.13.5"
-    "@fluentui/react-divider" "^9.3.2"
-    "@fluentui/react-drawer" "^9.8.5"
-    "@fluentui/react-field" "^9.3.5"
-    "@fluentui/react-image" "^9.2.2"
-    "@fluentui/react-infobutton" "9.0.0-beta.102"
-    "@fluentui/react-infolabel" "^9.3.5"
-    "@fluentui/react-input" "^9.6.5"
-    "@fluentui/react-label" "^9.2.2"
-    "@fluentui/react-link" "^9.5.3"
-    "@fluentui/react-list" "^9.2.5"
-    "@fluentui/react-menu" "^9.17.5"
-    "@fluentui/react-message-bar" "^9.5.3"
-    "@fluentui/react-motion" "^9.9.0"
-    "@fluentui/react-nav" "^9.2.1"
-    "@fluentui/react-overflow" "^9.4.5"
-    "@fluentui/react-persona" "^9.4.5"
-    "@fluentui/react-popover" "^9.11.5"
-    "@fluentui/react-portal" "^9.6.3"
-    "@fluentui/react-positioning" "^9.18.5"
-    "@fluentui/react-progress" "^9.3.5"
-    "@fluentui/react-provider" "^9.21.3"
-    "@fluentui/react-radio" "^9.4.5"
-    "@fluentui/react-rating" "^9.2.3"
-    "@fluentui/react-search" "^9.2.5"
-    "@fluentui/react-select" "^9.3.5"
-    "@fluentui/react-shared-contexts" "^9.24.0"
-    "@fluentui/react-skeleton" "^9.3.5"
-    "@fluentui/react-slider" "^9.4.5"
-    "@fluentui/react-spinbutton" "^9.4.5"
-    "@fluentui/react-spinner" "^9.6.2"
-    "@fluentui/react-swatch-picker" "^9.3.5"
-    "@fluentui/react-switch" "^9.3.5"
-    "@fluentui/react-table" "^9.17.5"
-    "@fluentui/react-tabs" "^9.8.3"
-    "@fluentui/react-tabster" "^9.25.3"
-    "@fluentui/react-tag-picker" "^9.6.5"
-    "@fluentui/react-tags" "^9.6.5"
-    "@fluentui/react-teaching-popover" "^9.5.5"
-    "@fluentui/react-text" "^9.5.2"
-    "@fluentui/react-textarea" "^9.5.5"
-    "@fluentui/react-theme" "^9.1.24"
-    "@fluentui/react-toast" "^9.5.3"
-    "@fluentui/react-toolbar" "^9.5.5"
-    "@fluentui/react-tooltip" "^9.7.5"
-    "@fluentui/react-tree" "^9.11.5"
-    "@fluentui/react-utilities" "^9.22.0"
-    "@fluentui/react-virtualizer" "9.0.0-alpha.100"
-    "@griffel/react" "^1.5.22"
+    "@fluentui/react-accordion" "^9.8.16"
+    "@fluentui/react-alert" "9.0.0-beta.132"
+    "@fluentui/react-aria" "^9.17.8"
+    "@fluentui/react-avatar" "^9.9.14"
+    "@fluentui/react-badge" "^9.4.13"
+    "@fluentui/react-breadcrumb" "^9.3.15"
+    "@fluentui/react-button" "^9.8.0"
+    "@fluentui/react-card" "^9.5.9"
+    "@fluentui/react-carousel" "^9.9.1"
+    "@fluentui/react-checkbox" "^9.5.13"
+    "@fluentui/react-color-picker" "^9.2.13"
+    "@fluentui/react-combobox" "^9.16.14"
+    "@fluentui/react-dialog" "^9.16.6"
+    "@fluentui/react-divider" "^9.6.0"
+    "@fluentui/react-drawer" "^9.11.2"
+    "@fluentui/react-field" "^9.4.13"
+    "@fluentui/react-image" "^9.3.13"
+    "@fluentui/react-infobutton" "9.0.0-beta.109"
+    "@fluentui/react-infolabel" "^9.4.14"
+    "@fluentui/react-input" "^9.7.13"
+    "@fluentui/react-label" "^9.3.13"
+    "@fluentui/react-link" "^9.7.2"
+    "@fluentui/react-list" "^9.6.8"
+    "@fluentui/react-menu" "^9.21.0"
+    "@fluentui/react-message-bar" "^9.6.17"
+    "@fluentui/react-motion" "^9.11.6"
+    "@fluentui/react-nav" "^9.3.17"
+    "@fluentui/react-overflow" "^9.6.7"
+    "@fluentui/react-persona" "^9.5.14"
+    "@fluentui/react-popover" "^9.13.0"
+    "@fluentui/react-portal" "^9.8.10"
+    "@fluentui/react-positioning" "^9.20.12"
+    "@fluentui/react-progress" "^9.4.13"
+    "@fluentui/react-provider" "^9.22.13"
+    "@fluentui/react-radio" "^9.5.13"
+    "@fluentui/react-rating" "^9.3.13"
+    "@fluentui/react-search" "^9.3.13"
+    "@fluentui/react-select" "^9.4.13"
+    "@fluentui/react-shared-contexts" "^9.26.1"
+    "@fluentui/react-skeleton" "^9.4.13"
+    "@fluentui/react-slider" "^9.5.13"
+    "@fluentui/react-spinbutton" "^9.5.13"
+    "@fluentui/react-spinner" "^9.7.13"
+    "@fluentui/react-swatch-picker" "^9.4.13"
+    "@fluentui/react-switch" "^9.5.2"
+    "@fluentui/react-table" "^9.19.7"
+    "@fluentui/react-tabs" "^9.11.0"
+    "@fluentui/react-tabster" "^9.26.12"
+    "@fluentui/react-tag-picker" "^9.7.15"
+    "@fluentui/react-tags" "^9.7.14"
+    "@fluentui/react-teaching-popover" "^9.6.15"
+    "@fluentui/react-text" "^9.6.13"
+    "@fluentui/react-textarea" "^9.6.13"
+    "@fluentui/react-theme" "^9.2.1"
+    "@fluentui/react-toast" "^9.7.11"
+    "@fluentui/react-toolbar" "^9.7.1"
+    "@fluentui/react-tooltip" "^9.9.0"
+    "@fluentui/react-tree" "^9.15.9"
+    "@fluentui/react-utilities" "^9.26.1"
+    "@fluentui/react-virtualizer" "9.0.0-alpha.109"
+    "@griffel/react" "^1.5.32"
     "@swc/helpers" "^0.5.1"
 
-"@fluentui/react-context-selector@^9.2.2":
-  version "9.2.2"
-  resolved "https://registry.yarnpkg.com/@fluentui/react-context-selector/-/react-context-selector-9.2.2.tgz#02d882ec5b35160358de1ae14675ca6c067031d2"
-  integrity sha512-R9710dBH2AYNbdQz0UpvSqoA8YZ8vVicyqGvWPKvDGCNbZB6GY1Cu5LbODpeAthylLXhgXxIlGEcoOpjBBpRbA==
+"@fluentui/react-context-selector@^9.2.14":
+  version "9.2.14"
+  resolved "https://registry.yarnpkg.com/@fluentui/react-context-selector/-/react-context-selector-9.2.14.tgz#187b3e3f56769c3419ae2ce96380e4d6559c49a7"
+  integrity sha512-2dhWztUfq7P7OHa5LEUY/BAez/dWYiC7rwFCWdh9ma5KKRMhLCOmyh1lNgzaaTCvK5MytHx0VzXgBkBJYJfLqg==
   dependencies:
-    "@fluentui/react-utilities" "^9.22.0"
+    "@fluentui/react-utilities" "^9.26.1"
     "@swc/helpers" "^0.5.1"
 
-"@fluentui/react-dialog@^9.13.5":
-  version "9.13.5"
-  resolved "https://registry.yarnpkg.com/@fluentui/react-dialog/-/react-dialog-9.13.5.tgz#efa138617dad313498063a5fdae6e827b235414a"
-  integrity sha512-0l8tpdKqg8+LPUwwxcngaCd2J3yWGqZ/vL7kAOaRpdOZGqh7nA+AJ5cCUSAaudQpxfwmxkKgIu2dQvpUQaM+tg==
+"@fluentui/react-dialog@^9.16.6":
+  version "9.16.6"
+  resolved "https://registry.yarnpkg.com/@fluentui/react-dialog/-/react-dialog-9.16.6.tgz#afa3a5f6b8ac2dfb10a81c20a9d6cbc8f9c428cd"
+  integrity sha512-GD6GXI7MiMytdR1eTFrN3svfS9DKFQqimS35vKx0+ysizoYYahRdATOGLXjUxoj77X5UGfoeysIXr9f1ZcIs5w==
   dependencies:
     "@fluentui/keyboard-keys" "^9.0.8"
-    "@fluentui/react-aria" "^9.15.3"
-    "@fluentui/react-context-selector" "^9.2.2"
+    "@fluentui/react-aria" "^9.17.8"
+    "@fluentui/react-context-selector" "^9.2.14"
     "@fluentui/react-icons" "^2.0.245"
-    "@fluentui/react-jsx-runtime" "^9.1.2"
-    "@fluentui/react-motion" "^9.9.0"
-    "@fluentui/react-motion-components-preview" "^0.6.2"
-    "@fluentui/react-portal" "^9.6.3"
-    "@fluentui/react-shared-contexts" "^9.24.0"
-    "@fluentui/react-tabster" "^9.25.3"
-    "@fluentui/react-theme" "^9.1.24"
-    "@fluentui/react-utilities" "^9.22.0"
-    "@griffel/react" "^1.5.22"
+    "@fluentui/react-jsx-runtime" "^9.3.5"
+    "@fluentui/react-motion" "^9.11.6"
+    "@fluentui/react-motion-components-preview" "^0.15.0"
+    "@fluentui/react-portal" "^9.8.10"
+    "@fluentui/react-shared-contexts" "^9.26.1"
+    "@fluentui/react-tabster" "^9.26.12"
+    "@fluentui/react-theme" "^9.2.1"
+    "@fluentui/react-utilities" "^9.26.1"
+    "@griffel/react" "^1.5.32"
     "@swc/helpers" "^0.5.1"
 
-"@fluentui/react-divider@^9.3.2":
-  version "9.3.2"
-  resolved "https://registry.yarnpkg.com/@fluentui/react-divider/-/react-divider-9.3.2.tgz#a975f981ae241e18884d066bcefe28e8e5f37511"
-  integrity sha512-YCaPVDhwQ3jYui0oc+R2rWnOGBS+iQqMkz7oxk3Uu+rDfH259daCkX5Wmvnvlb0sk2J9l3+cpEq++cf54Ierog==
+"@fluentui/react-divider@^9.6.0":
+  version "9.6.0"
+  resolved "https://registry.yarnpkg.com/@fluentui/react-divider/-/react-divider-9.6.0.tgz#338a2d6f3b370433346d8b081a51da6410a0fd9b"
+  integrity sha512-J8xfnmitXiA0FVxvaTEVxWOZMXs7EtYy+uZ1rFU/g4yaOrC4Gl0BCBt/n4+e4Nuyvz5ne3ZU9KY9DS433QH9qA==
   dependencies:
-    "@fluentui/react-jsx-runtime" "^9.1.2"
-    "@fluentui/react-shared-contexts" "^9.24.0"
-    "@fluentui/react-theme" "^9.1.24"
-    "@fluentui/react-utilities" "^9.22.0"
-    "@griffel/react" "^1.5.22"
+    "@fluentui/react-jsx-runtime" "^9.3.5"
+    "@fluentui/react-shared-contexts" "^9.26.1"
+    "@fluentui/react-theme" "^9.2.1"
+    "@fluentui/react-utilities" "^9.26.1"
+    "@griffel/react" "^1.5.32"
     "@swc/helpers" "^0.5.1"
 
-"@fluentui/react-drawer@^9.8.5":
-  version "9.8.5"
-  resolved "https://registry.yarnpkg.com/@fluentui/react-drawer/-/react-drawer-9.8.5.tgz#8f5ae68504be0229b72194eaeae7c2552ef9ce8c"
-  integrity sha512-s061UIQ2DzG3+5hHtuq1FH8nVCk/L4v3j5chTuPqcRX4lnwBp7zcDpJ4iG3OGYugXuqSuO0KEx8O/dyQ8PMvQw==
+"@fluentui/react-drawer@^9.11.2":
+  version "9.11.2"
+  resolved "https://registry.yarnpkg.com/@fluentui/react-drawer/-/react-drawer-9.11.2.tgz#d4a5bb291d1c01eefee30356f0725d578a651f0f"
+  integrity sha512-DdPu8y0WiDmjdggy7BWf+qM+mUVQCaD1+pF/fY2P40kBVS+cpaoRr6qOhZnIyrWeec3+ThtkTDnS3vj1pJ7eCA==
   dependencies:
-    "@fluentui/react-dialog" "^9.13.5"
-    "@fluentui/react-jsx-runtime" "^9.1.2"
-    "@fluentui/react-motion" "^9.9.0"
-    "@fluentui/react-portal" "^9.6.3"
-    "@fluentui/react-shared-contexts" "^9.24.0"
-    "@fluentui/react-tabster" "^9.25.3"
-    "@fluentui/react-theme" "^9.1.24"
-    "@fluentui/react-utilities" "^9.22.0"
-    "@griffel/react" "^1.5.22"
+    "@fluentui/react-dialog" "^9.16.6"
+    "@fluentui/react-jsx-runtime" "^9.3.5"
+    "@fluentui/react-motion" "^9.11.6"
+    "@fluentui/react-motion-components-preview" "^0.15.0"
+    "@fluentui/react-portal" "^9.8.10"
+    "@fluentui/react-shared-contexts" "^9.26.1"
+    "@fluentui/react-tabster" "^9.26.12"
+    "@fluentui/react-theme" "^9.2.1"
+    "@fluentui/react-utilities" "^9.26.1"
+    "@griffel/react" "^1.5.32"
     "@swc/helpers" "^0.5.1"
 
-"@fluentui/react-field@^9.3.5":
-  version "9.3.5"
-  resolved "https://registry.yarnpkg.com/@fluentui/react-field/-/react-field-9.3.5.tgz#cd931ff305f90d5d91412478609ed5f2becbef96"
-  integrity sha512-I2YDg7Mn8cHfcF4carZLwqj+qKyCBK6Z/siYELkUEzoRw1rPbZsg+tioYAs/JPgIkZvapkGqzErnHlyoyHU59A==
+"@fluentui/react-field@^9.4.13":
+  version "9.4.13"
+  resolved "https://registry.yarnpkg.com/@fluentui/react-field/-/react-field-9.4.13.tgz#c0757552d0d9197407f731f7fd51829faf579f91"
+  integrity sha512-qGTTqdLlrllV3b2DYIGrrGD82Bp0WZR0GR30iT+Y9K3fEh0jhXZ5CmBuNKfy8XbWujfAiHpCv7z5zKAv2rKvmQ==
   dependencies:
-    "@fluentui/react-context-selector" "^9.2.2"
+    "@fluentui/react-context-selector" "^9.2.14"
     "@fluentui/react-icons" "^2.0.245"
-    "@fluentui/react-jsx-runtime" "^9.1.2"
-    "@fluentui/react-label" "^9.2.2"
-    "@fluentui/react-shared-contexts" "^9.24.0"
-    "@fluentui/react-theme" "^9.1.24"
-    "@fluentui/react-utilities" "^9.22.0"
-    "@griffel/react" "^1.5.22"
+    "@fluentui/react-jsx-runtime" "^9.3.5"
+    "@fluentui/react-label" "^9.3.13"
+    "@fluentui/react-shared-contexts" "^9.26.1"
+    "@fluentui/react-theme" "^9.2.1"
+    "@fluentui/react-utilities" "^9.26.1"
+    "@griffel/react" "^1.5.32"
     "@swc/helpers" "^0.5.1"
 
 "@fluentui/react-icons@^2.0.237", "@fluentui/react-icons@^2.0.239", "@fluentui/react-icons@^2.0.245", "@fluentui/react-icons@latest":
-  version "2.0.305"
-  resolved "https://registry.yarnpkg.com/@fluentui/react-icons/-/react-icons-2.0.305.tgz#c4c216590d418fef9106bd03f41ca3e9a8c82bde"
-  integrity sha512-lxJZsW4IKaPaIrlaZlvDFujztKwWXSR3tUMBUBG0WtEGoQkbrWhrt8fqzhQ9BEbq02FtifLFUpaIqiJ326//Rw==
+  version "2.0.317"
+  resolved "https://registry.yarnpkg.com/@fluentui/react-icons/-/react-icons-2.0.317.tgz#bcb9d9aa62674ab04abc182566a607f5f4f65675"
+  integrity sha512-yB1IYJRLoC8qKBv8zK5OWpBLkT4wWUp5qPu5XomDWp+FONu3Gt4WzEwcW1Znl9HxRvKu9SZwpdMjzK9AondqNg==
   dependencies:
     "@griffel/react" "^1.0.0"
     tslib "^2.1.0"
 
-"@fluentui/react-image@^9.2.2":
-  version "9.2.2"
-  resolved "https://registry.yarnpkg.com/@fluentui/react-image/-/react-image-9.2.2.tgz#c1db1a6bc5de64a605d0a48cd7efb71e8e8571b2"
-  integrity sha512-HYBQdaYr7xt1tSlPUEGyu/U3+TF3z2s2qxN41WQwjo93fhFwnVsYR1hDYQqVFa0tIOY1/ZGG3BIvgNINAFe/hw==
+"@fluentui/react-image@^9.3.13":
+  version "9.3.13"
+  resolved "https://registry.yarnpkg.com/@fluentui/react-image/-/react-image-9.3.13.tgz#cd83ae368028b24fbec2cbf4a68c7c001cdef4d0"
+  integrity sha512-814opBhEi8oeNaYxapNL8GQqWxLScuRw/QNX1OeCqKvoGNHOHLlqanV4IYzIgJxCzTTgSg/y6JJ1NadKcDdwZQ==
   dependencies:
-    "@fluentui/react-jsx-runtime" "^9.1.2"
-    "@fluentui/react-shared-contexts" "^9.24.0"
-    "@fluentui/react-theme" "^9.1.24"
-    "@fluentui/react-utilities" "^9.22.0"
-    "@griffel/react" "^1.5.22"
+    "@fluentui/react-jsx-runtime" "^9.3.5"
+    "@fluentui/react-shared-contexts" "^9.26.1"
+    "@fluentui/react-theme" "^9.2.1"
+    "@fluentui/react-utilities" "^9.26.1"
+    "@griffel/react" "^1.5.32"
     "@swc/helpers" "^0.5.1"
 
-"@fluentui/react-infobutton@9.0.0-beta.102":
-  version "9.0.0-beta.102"
-  resolved "https://registry.npmjs.org/@fluentui/react-infobutton/-/react-infobutton-9.0.0-beta.102.tgz"
-  integrity sha512-3kA4F0Vga8Ds6JGlBajLCCDOo/LmPuS786Wg7ui4ZTDYVIMzy1yp2XuVcZniifBFvEp0HQCUoDPWUV0VI3FfzQ==
+"@fluentui/react-infobutton@9.0.0-beta.109":
+  version "9.0.0-beta.109"
+  resolved "https://registry.yarnpkg.com/@fluentui/react-infobutton/-/react-infobutton-9.0.0-beta.109.tgz#a87396cb0cee5b5a8a8d8594913edec88c72684d"
+  integrity sha512-5OUJG3V0G9DvP8zG0ixrBIr1rrg/NDAgwqLkr9kPqzYHibg7RiBvNrnmH/IYnSGPkLpOAFfVGD+BTp0ui+uNww==
   dependencies:
     "@fluentui/react-icons" "^2.0.237"
-    "@fluentui/react-jsx-runtime" "^9.0.36"
-    "@fluentui/react-label" "^9.1.68"
-    "@fluentui/react-popover" "^9.9.6"
-    "@fluentui/react-tabster" "^9.21.0"
-    "@fluentui/react-theme" "^9.1.19"
-    "@fluentui/react-utilities" "^9.18.7"
-    "@griffel/react" "^1.5.14"
+    "@fluentui/react-jsx-runtime" "^9.3.5"
+    "@fluentui/react-label" "^9.3.13"
+    "@fluentui/react-popover" "^9.13.0"
+    "@fluentui/react-tabster" "^9.26.12"
+    "@fluentui/react-theme" "^9.2.1"
+    "@fluentui/react-utilities" "^9.26.1"
+    "@griffel/react" "^1.5.32"
     "@swc/helpers" "^0.5.1"
 
-"@fluentui/react-infolabel@^9.3.5":
+"@fluentui/react-infolabel@^9.4.14":
+  version "9.4.14"
+  resolved "https://registry.yarnpkg.com/@fluentui/react-infolabel/-/react-infolabel-9.4.14.tgz#128bf4bf8f0673f2ddac6631a87675325dd401b9"
+  integrity sha512-qFN9QVolEqZv/tizsmGkPHNNf/eQxMJc/woTQgj2WKRTuTlaYmAG07MC1giBFV58/agUyf6j4miEcDUcFiEpSw==
+  dependencies:
+    "@fluentui/react-icons" "^2.0.245"
+    "@fluentui/react-jsx-runtime" "^9.3.5"
+    "@fluentui/react-label" "^9.3.13"
+    "@fluentui/react-popover" "^9.13.0"
+    "@fluentui/react-shared-contexts" "^9.26.1"
+    "@fluentui/react-tabster" "^9.26.12"
+    "@fluentui/react-theme" "^9.2.1"
+    "@fluentui/react-utilities" "^9.26.1"
+    "@griffel/react" "^1.5.32"
+    "@swc/helpers" "^0.5.1"
+
+"@fluentui/react-input@^9.7.13":
+  version "9.7.13"
+  resolved "https://registry.yarnpkg.com/@fluentui/react-input/-/react-input-9.7.13.tgz#7e35a42f9fe8f3efbf544409f38ed7297f925aba"
+  integrity sha512-klhtp4D85Qt8mCGc3Z7kAAAM2mKrpzXiE/I2sCQDFxKlFvwl8Sf4CYnodbca4ywlLI/2nfDK7co7M15rGSIl6A==
+  dependencies:
+    "@fluentui/react-field" "^9.4.13"
+    "@fluentui/react-jsx-runtime" "^9.3.5"
+    "@fluentui/react-shared-contexts" "^9.26.1"
+    "@fluentui/react-theme" "^9.2.1"
+    "@fluentui/react-utilities" "^9.26.1"
+    "@griffel/react" "^1.5.32"
+    "@swc/helpers" "^0.5.1"
+
+"@fluentui/react-jsx-runtime@^9.3.5":
   version "9.3.5"
-  resolved "https://registry.yarnpkg.com/@fluentui/react-infolabel/-/react-infolabel-9.3.5.tgz#8767aff9f14ab003a83a4b7178ed8815ff9ed9d2"
-  integrity sha512-IjN9HvR8yRTxN89KHG4KV3Aj8bsRfrc7RgEFyjLvPfG5m7FA0OqyF/RxBza1/OvaKcTc71jx3FAg7QkBD7Lj1g==
+  resolved "https://registry.yarnpkg.com/@fluentui/react-jsx-runtime/-/react-jsx-runtime-9.3.5.tgz#1c66ddc530c09a1d522c779e62c6e99e9bfa3532"
+  integrity sha512-Zrgz35HaG1ZHAV8tvUyxHJ6nOcVWfE1iqJ86WGSns4KChda6WfSZeTap+b7tjPiAyOAcH8KCBxqobLybqExMqA==
   dependencies:
-    "@fluentui/react-icons" "^2.0.245"
-    "@fluentui/react-jsx-runtime" "^9.1.2"
-    "@fluentui/react-label" "^9.2.2"
-    "@fluentui/react-popover" "^9.11.5"
-    "@fluentui/react-shared-contexts" "^9.24.0"
-    "@fluentui/react-tabster" "^9.25.3"
-    "@fluentui/react-theme" "^9.1.24"
-    "@fluentui/react-utilities" "^9.22.0"
-    "@griffel/react" "^1.5.22"
-    "@swc/helpers" "^0.5.1"
-
-"@fluentui/react-input@^9.6.5":
-  version "9.6.5"
-  resolved "https://registry.yarnpkg.com/@fluentui/react-input/-/react-input-9.6.5.tgz#3a831170adc7ba63e0d1eddc492eb780855c4b99"
-  integrity sha512-LP8aMFrfC4iiV7O1OcXb5QlYvd287JKDsi1YuaRSh88NByr89QLuT/K6kC4ARwadPW9iejn1GZm82i2XsqW9sA==
-  dependencies:
-    "@fluentui/react-field" "^9.3.5"
-    "@fluentui/react-jsx-runtime" "^9.1.2"
-    "@fluentui/react-shared-contexts" "^9.24.0"
-    "@fluentui/react-theme" "^9.1.24"
-    "@fluentui/react-utilities" "^9.22.0"
-    "@griffel/react" "^1.5.22"
-    "@swc/helpers" "^0.5.1"
-
-"@fluentui/react-jsx-runtime@^9.0.36", "@fluentui/react-jsx-runtime@^9.0.39":
-  version "9.0.50"
-  resolved "https://registry.npmjs.org/@fluentui/react-jsx-runtime/-/react-jsx-runtime-9.0.50.tgz"
-  integrity sha512-dnelPmz0x591tr58B/jbIHVzgjWskMkBmWEvZJc2rlbGH1oZl+MPJqvVdOAMvLTKJzqVmNkeSDtQmkjzjccogA==
-  dependencies:
-    "@fluentui/react-utilities" "^9.18.20"
+    "@fluentui/react-utilities" "^9.26.1"
     "@swc/helpers" "^0.5.1"
     react-is "^17.0.2"
 
-"@fluentui/react-jsx-runtime@^9.1.2":
-  version "9.1.2"
-  resolved "https://registry.yarnpkg.com/@fluentui/react-jsx-runtime/-/react-jsx-runtime-9.1.2.tgz#0113a30ef0b37c3e572cdc2324f05ba34c6bb7e8"
-  integrity sha512-igGuh0P7Gd09Kk3g6JwjnaRIRk+mluCbpf+KcAUde6bxZ/5qB50HGX+DOGWa3+RPd5240+HLBxpT3Y985INgqw==
+"@fluentui/react-label@^9.3.13":
+  version "9.3.13"
+  resolved "https://registry.yarnpkg.com/@fluentui/react-label/-/react-label-9.3.13.tgz#c0f6e9ffba2f90c19b7be1e9a30d0beef9380884"
+  integrity sha512-nWNPUH766eIUVXRBFPLkvkPA9Ln4IP56J8ocGS62dLB1Wc4ggh1G3UDtp2wMgvqdkE4ngKyfh8ERemg/aJXdFA==
   dependencies:
-    "@fluentui/react-utilities" "^9.22.0"
-    "@swc/helpers" "^0.5.1"
-    react-is "^17.0.2"
-
-"@fluentui/react-label@^9.1.68", "@fluentui/react-label@^9.2.2":
-  version "9.2.2"
-  resolved "https://registry.yarnpkg.com/@fluentui/react-label/-/react-label-9.2.2.tgz#fa7af2abba288f65d56733d101f0e2c0c9310a76"
-  integrity sha512-4SOSVCFzl5Of4D9OBkz0K4+jpkkuLBmurRzwTvgNkArMYYW7NpZZoVzxsGJLtXYMB+Uf2zIRyHUUM0CDTtGOjw==
-  dependencies:
-    "@fluentui/react-jsx-runtime" "^9.1.2"
-    "@fluentui/react-shared-contexts" "^9.24.0"
-    "@fluentui/react-theme" "^9.1.24"
-    "@fluentui/react-utilities" "^9.22.0"
-    "@griffel/react" "^1.5.22"
+    "@fluentui/react-jsx-runtime" "^9.3.5"
+    "@fluentui/react-shared-contexts" "^9.26.1"
+    "@fluentui/react-theme" "^9.2.1"
+    "@fluentui/react-utilities" "^9.26.1"
+    "@griffel/react" "^1.5.32"
     "@swc/helpers" "^0.5.1"
 
-"@fluentui/react-link@^9.5.3":
-  version "9.5.3"
-  resolved "https://registry.yarnpkg.com/@fluentui/react-link/-/react-link-9.5.3.tgz#908562456fe534fb3b2050bf985acb5a67fb4758"
-  integrity sha512-sEOU1jQoZODD2kVgyjYY/h5ylicj0ojVnLW2AaXnAK6kgkUiioDGDXz7rHsmVhTqKkLfUV2ZClFjc+DHI4b64A==
+"@fluentui/react-link@^9.7.2":
+  version "9.7.2"
+  resolved "https://registry.yarnpkg.com/@fluentui/react-link/-/react-link-9.7.2.tgz#a1a81744109bdebe94f53716dbb63052d4f5250b"
+  integrity sha512-DdK0/stocCPgSzMC2FHVG+x1TL3tYh/xBQAK5N2YWkAqUGuWErKUKHMVvUvwT24erDHyrt3o5Zo1ddv4hninIQ==
   dependencies:
     "@fluentui/keyboard-keys" "^9.0.8"
-    "@fluentui/react-jsx-runtime" "^9.1.2"
-    "@fluentui/react-shared-contexts" "^9.24.0"
-    "@fluentui/react-tabster" "^9.25.3"
-    "@fluentui/react-theme" "^9.1.24"
-    "@fluentui/react-utilities" "^9.22.0"
-    "@griffel/react" "^1.5.22"
+    "@fluentui/react-jsx-runtime" "^9.3.5"
+    "@fluentui/react-shared-contexts" "^9.26.1"
+    "@fluentui/react-tabster" "^9.26.12"
+    "@fluentui/react-theme" "^9.2.1"
+    "@fluentui/react-utilities" "^9.26.1"
+    "@griffel/react" "^1.5.32"
     "@swc/helpers" "^0.5.1"
 
-"@fluentui/react-list@^9.2.5":
-  version "9.2.5"
-  resolved "https://registry.yarnpkg.com/@fluentui/react-list/-/react-list-9.2.5.tgz#74e749ecafef2412808ddd15cd7756678cc4d69d"
-  integrity sha512-xZbuSAxMzmEgpIUVEQPraqJV1gh46HJreDrS7Njg4t3DT1Knf3m137tPcym8dMvGOmeerMMjBCaRb1p+9/Rf0Q==
+"@fluentui/react-list@^9.6.8":
+  version "9.6.8"
+  resolved "https://registry.yarnpkg.com/@fluentui/react-list/-/react-list-9.6.8.tgz#bd4bf4b86f7a5d06f59182282f42d3d2ae7c6249"
+  integrity sha512-/In4nuDTpbsueJGjaakQVCrkd3uVRILaawC4tXLRcEUwvQXmoHRBjQBuDGhqRp0/N1Od/cdh1U5E/a5qaLtf5A==
   dependencies:
     "@fluentui/keyboard-keys" "^9.0.8"
-    "@fluentui/react-checkbox" "^9.4.5"
-    "@fluentui/react-context-selector" "^9.2.2"
-    "@fluentui/react-jsx-runtime" "^9.1.2"
-    "@fluentui/react-shared-contexts" "^9.24.0"
-    "@fluentui/react-tabster" "^9.25.3"
-    "@fluentui/react-theme" "^9.1.24"
-    "@fluentui/react-utilities" "^9.22.0"
-    "@griffel/react" "^1.5.22"
+    "@fluentui/react-checkbox" "^9.5.13"
+    "@fluentui/react-context-selector" "^9.2.14"
+    "@fluentui/react-jsx-runtime" "^9.3.5"
+    "@fluentui/react-shared-contexts" "^9.26.1"
+    "@fluentui/react-tabster" "^9.26.12"
+    "@fluentui/react-theme" "^9.2.1"
+    "@fluentui/react-utilities" "^9.26.1"
+    "@griffel/react" "^1.5.32"
     "@swc/helpers" "^0.5.1"
 
-"@fluentui/react-menu@^9.17.5":
-  version "9.17.5"
-  resolved "https://registry.yarnpkg.com/@fluentui/react-menu/-/react-menu-9.17.5.tgz#17d932a7670f04721b75947075c6d0252c60bb4e"
-  integrity sha512-j72sTvkUbfI4KucerP9L/c2qz7V1ok5O4798F6QsQj1PLGdH23XhUnarUM3WX2dJbWUu4x8IKlwlaBK3dUyvcQ==
+"@fluentui/react-menu@^9.21.0":
+  version "9.21.0"
+  resolved "https://registry.yarnpkg.com/@fluentui/react-menu/-/react-menu-9.21.0.tgz#4df1d3a44968908ce9b10feb76117a1429002632"
+  integrity sha512-q/A3DERyRsPatBZ6C23mH+wh/k9OTTA8tNa7sHjHzMFuUTPR+aluLVAxtj6t6stQ09wpxUFtwYrUMq8WJisAJQ==
   dependencies:
     "@fluentui/keyboard-keys" "^9.0.8"
-    "@fluentui/react-aria" "^9.15.3"
-    "@fluentui/react-context-selector" "^9.2.2"
+    "@fluentui/react-aria" "^9.17.8"
+    "@fluentui/react-context-selector" "^9.2.14"
     "@fluentui/react-icons" "^2.0.245"
-    "@fluentui/react-jsx-runtime" "^9.1.2"
-    "@fluentui/react-portal" "^9.6.3"
-    "@fluentui/react-positioning" "^9.18.5"
-    "@fluentui/react-shared-contexts" "^9.24.0"
-    "@fluentui/react-tabster" "^9.25.3"
-    "@fluentui/react-theme" "^9.1.24"
-    "@fluentui/react-utilities" "^9.22.0"
-    "@griffel/react" "^1.5.22"
+    "@fluentui/react-jsx-runtime" "^9.3.5"
+    "@fluentui/react-portal" "^9.8.10"
+    "@fluentui/react-positioning" "^9.20.12"
+    "@fluentui/react-shared-contexts" "^9.26.1"
+    "@fluentui/react-tabster" "^9.26.12"
+    "@fluentui/react-theme" "^9.2.1"
+    "@fluentui/react-utilities" "^9.26.1"
+    "@griffel/react" "^1.5.32"
     "@swc/helpers" "^0.5.1"
 
-"@fluentui/react-message-bar@^9.5.3":
-  version "9.5.3"
-  resolved "https://registry.yarnpkg.com/@fluentui/react-message-bar/-/react-message-bar-9.5.3.tgz#5f568fac1e86ae783ab7a26bacd64573248079e2"
-  integrity sha512-w6AQIz/O3HQX2S8LFnH7qNbhybG5KXv19BY8xeOchQJ+NAw3U1GgKX5+7UxKU/DNsBSL5adQoe3SUvexALfSUw==
+"@fluentui/react-message-bar@^9.6.17":
+  version "9.6.17"
+  resolved "https://registry.yarnpkg.com/@fluentui/react-message-bar/-/react-message-bar-9.6.17.tgz#f42d9ebeed531fde647b625c1cfb0a78c6e1e45a"
+  integrity sha512-Izb0Qqnw5P1WKAXH/kAkZDjyZCnd1FbU8Z5VpTIdftSZr8iqOT00ONCM8edD55pj17tVJKY0OmnBlUL/rfLFrA==
   dependencies:
-    "@fluentui/react-button" "^9.5.3"
+    "@fluentui/react-button" "^9.8.0"
     "@fluentui/react-icons" "^2.0.245"
-    "@fluentui/react-jsx-runtime" "^9.1.2"
-    "@fluentui/react-link" "^9.5.3"
-    "@fluentui/react-shared-contexts" "^9.24.0"
-    "@fluentui/react-theme" "^9.1.24"
-    "@fluentui/react-utilities" "^9.22.0"
-    "@griffel/react" "^1.5.22"
+    "@fluentui/react-jsx-runtime" "^9.3.5"
+    "@fluentui/react-link" "^9.7.2"
+    "@fluentui/react-motion" "^9.11.6"
+    "@fluentui/react-motion-components-preview" "^0.15.0"
+    "@fluentui/react-shared-contexts" "^9.26.1"
+    "@fluentui/react-theme" "^9.2.1"
+    "@fluentui/react-utilities" "^9.26.1"
+    "@griffel/react" "^1.5.32"
     "@swc/helpers" "^0.5.1"
-    react-transition-group "^4.4.1"
 
-"@fluentui/react-motion-components-preview@^0.6.2":
-  version "0.6.2"
-  resolved "https://registry.yarnpkg.com/@fluentui/react-motion-components-preview/-/react-motion-components-preview-0.6.2.tgz#9538900594c0f55c5d568e744a0f6311ffd73310"
-  integrity sha512-vVFnNXQESs2VbLQMx7Quu/49D+aUmXTS6/oTEfkK5fW5CCec11K4BNYkaQMorhMudbdBIPz4d4thzNx7YenHcg==
+"@fluentui/react-motion-components-preview@^0.15.0":
+  version "0.15.0"
+  resolved "https://registry.yarnpkg.com/@fluentui/react-motion-components-preview/-/react-motion-components-preview-0.15.0.tgz#703d91fee92887da73ebab8245468ccaa61a7cdc"
+  integrity sha512-CUNl3WZt4RU4q6iAG56M3WRAq5sxfm8BNr9Me5dru1mkDXwgsdrCk03UFzydru3gThmuyYsBHwze79YrPzzmxw==
   dependencies:
     "@fluentui/react-motion" "*"
+    "@fluentui/react-utilities" "*"
     "@swc/helpers" "^0.5.1"
 
-"@fluentui/react-motion@*", "@fluentui/react-motion@^9.9.0":
-  version "9.9.0"
-  resolved "https://registry.yarnpkg.com/@fluentui/react-motion/-/react-motion-9.9.0.tgz#36cdc77da9abf4596575dec402e0560da2a8ea78"
-  integrity sha512-xgm/CkU1UvemooplEFKJL9mfGJFvzId2DJ1WYTFAa5TSZMtzOAZuPuwS/PrPNFuwjnhvCMShDj8zazgvR5i37A==
+"@fluentui/react-motion@*", "@fluentui/react-motion@^9.11.6":
+  version "9.11.6"
+  resolved "https://registry.yarnpkg.com/@fluentui/react-motion/-/react-motion-9.11.6.tgz#be3ddd5ebd26c6a837a40262b0eb9cdd74d3d19f"
+  integrity sha512-WZiqEtO0vCUYjYjkvxm9h1r/VRVEi0a4hDhVxCP3Ptsfn5ts5CEf61WbJyrmvvWD7X9TamP2SEf+lEmS8Qy89A==
   dependencies:
-    "@fluentui/react-shared-contexts" "^9.24.0"
-    "@fluentui/react-utilities" "^9.22.0"
+    "@fluentui/react-shared-contexts" "^9.26.1"
+    "@fluentui/react-utilities" "^9.26.1"
     "@swc/helpers" "^0.5.1"
 
-"@fluentui/react-nav@^9.2.1":
-  version "9.2.1"
-  resolved "https://registry.yarnpkg.com/@fluentui/react-nav/-/react-nav-9.2.1.tgz#5f3fe6d96f6f26810d52fca3fc482274c3bf2f54"
-  integrity sha512-5bvuU9TvBUEf1FTTEM7QtwW3GK7R/j9XIB9Oq8+xSGHbf0IdtntHcpoOj7YGGtjMYd7YrEwt4RSnckcnCEWrhQ==
+"@fluentui/react-nav@^9.3.17":
+  version "9.3.17"
+  resolved "https://registry.yarnpkg.com/@fluentui/react-nav/-/react-nav-9.3.17.tgz#01c541b484f04f9657d2c2c56fc112d5439c49c5"
+  integrity sha512-v6ftZxtwn+paTelr0W54OpZ/MOJTFf4fnt6IaYmlmM9ypviLteWclNrhtADR/mAf4gad+lieQrraXtnF5NA6hA==
   dependencies:
-    "@fluentui/react-aria" "^9.15.3"
-    "@fluentui/react-button" "^9.5.3"
-    "@fluentui/react-context-selector" "^9.2.2"
-    "@fluentui/react-divider" "^9.3.2"
-    "@fluentui/react-drawer" "^9.8.5"
+    "@fluentui/react-aria" "^9.17.8"
+    "@fluentui/react-button" "^9.8.0"
+    "@fluentui/react-context-selector" "^9.2.14"
+    "@fluentui/react-divider" "^9.6.0"
+    "@fluentui/react-drawer" "^9.11.2"
     "@fluentui/react-icons" "^2.0.245"
-    "@fluentui/react-jsx-runtime" "^9.1.2"
-    "@fluentui/react-motion" "^9.9.0"
-    "@fluentui/react-shared-contexts" "^9.24.0"
-    "@fluentui/react-tabster" "^9.25.3"
-    "@fluentui/react-theme" "^9.1.24"
-    "@fluentui/react-tooltip" "^9.7.5"
-    "@fluentui/react-utilities" "^9.22.0"
-    "@griffel/react" "^1.5.22"
+    "@fluentui/react-jsx-runtime" "^9.3.5"
+    "@fluentui/react-motion" "^9.11.6"
+    "@fluentui/react-motion-components-preview" "^0.15.0"
+    "@fluentui/react-shared-contexts" "^9.26.1"
+    "@fluentui/react-tabster" "^9.26.12"
+    "@fluentui/react-theme" "^9.2.1"
+    "@fluentui/react-tooltip" "^9.9.0"
+    "@fluentui/react-utilities" "^9.26.1"
+    "@griffel/react" "^1.5.32"
     "@swc/helpers" "^0.5.1"
 
-"@fluentui/react-overflow@^9.4.5":
-  version "9.4.5"
-  resolved "https://registry.yarnpkg.com/@fluentui/react-overflow/-/react-overflow-9.4.5.tgz#feffd8fae3a73d734c19aa32a56312ea2566b5d6"
-  integrity sha512-IrAI1YFO7Kx0OurKktDsIWOm7EES69TsRkX3/Nf3o+TV+tEAErT6gnTg1mQoKnrj/UJ9prd8gNBOesOH254NYA==
+"@fluentui/react-overflow@^9.6.7":
+  version "9.6.7"
+  resolved "https://registry.yarnpkg.com/@fluentui/react-overflow/-/react-overflow-9.6.7.tgz#667ced0d1dec5827e75cce0184fb4328787dd4c5"
+  integrity sha512-vJ1F3TNR8j0V215lhthjwvWQgq5pjpgjIS31z3/L+VeApcWy/BtvMk9420KzpOnKbDxgwy6ZTvXxKbE/OYtngA==
   dependencies:
-    "@fluentui/priority-overflow" "^9.1.15"
-    "@fluentui/react-context-selector" "^9.2.2"
-    "@fluentui/react-theme" "^9.1.24"
-    "@fluentui/react-utilities" "^9.22.0"
-    "@griffel/react" "^1.5.22"
+    "@fluentui/priority-overflow" "^9.2.1"
+    "@fluentui/react-context-selector" "^9.2.14"
+    "@fluentui/react-theme" "^9.2.1"
+    "@fluentui/react-utilities" "^9.26.1"
+    "@griffel/react" "^1.5.32"
     "@swc/helpers" "^0.5.1"
 
-"@fluentui/react-persona@^9.4.5":
-  version "9.4.5"
-  resolved "https://registry.yarnpkg.com/@fluentui/react-persona/-/react-persona-9.4.5.tgz#fa75495041bd57bd8339da104a8db6593672ac7b"
-  integrity sha512-i8pQjSgc4FoRGp5veD1C1unk1ZlEuPryjxNKUEZQnbDrL2KIOmPY5TrguKKCUGrG1QTAofkvAY+S4scdOYKdDg==
+"@fluentui/react-persona@^9.5.14":
+  version "9.5.14"
+  resolved "https://registry.yarnpkg.com/@fluentui/react-persona/-/react-persona-9.5.14.tgz#5ad1333f0bd5599c1b55eee346ae05e9fd0e4d9a"
+  integrity sha512-s4jwCbx7l065q35NigldAbGJ4rEJS6UxigaqsnLaWlXnU17klpIPa/awVutGJi0TFa3vDBC8MD/3k74flBj1bw==
   dependencies:
-    "@fluentui/react-avatar" "^9.8.5"
-    "@fluentui/react-badge" "^9.3.2"
-    "@fluentui/react-jsx-runtime" "^9.1.2"
-    "@fluentui/react-shared-contexts" "^9.24.0"
-    "@fluentui/react-theme" "^9.1.24"
-    "@fluentui/react-utilities" "^9.22.0"
-    "@griffel/react" "^1.5.22"
+    "@fluentui/react-avatar" "^9.9.14"
+    "@fluentui/react-badge" "^9.4.13"
+    "@fluentui/react-jsx-runtime" "^9.3.5"
+    "@fluentui/react-shared-contexts" "^9.26.1"
+    "@fluentui/react-theme" "^9.2.1"
+    "@fluentui/react-utilities" "^9.26.1"
+    "@griffel/react" "^1.5.32"
     "@swc/helpers" "^0.5.1"
 
-"@fluentui/react-popover@^9.11.5", "@fluentui/react-popover@^9.9.6":
-  version "9.11.5"
-  resolved "https://registry.yarnpkg.com/@fluentui/react-popover/-/react-popover-9.11.5.tgz#9e03931146068412d1a5d48d4b1816951a7c233a"
-  integrity sha512-OP82wpptdzoMOUoqRhQ4uURxh8apajaCvfX4/hHM8kOJuzYEWptccNxXYRlx0dRpZECqg279GyM393yUsAGmSw==
+"@fluentui/react-popover@^9.13.0":
+  version "9.13.0"
+  resolved "https://registry.yarnpkg.com/@fluentui/react-popover/-/react-popover-9.13.0.tgz#3f874e06d6ebbaa06fd07dd26e3a650b0d2d863d"
+  integrity sha512-zNwpHDtwuDjjpZqg2FqPhNcHgJSWuH6+KUjogbx3GRyKgAwToDzdORKHkWVBtehAJEUu8uoLDoiw+GCeZgyPlg==
   dependencies:
     "@fluentui/keyboard-keys" "^9.0.8"
-    "@fluentui/react-aria" "^9.15.3"
-    "@fluentui/react-context-selector" "^9.2.2"
-    "@fluentui/react-jsx-runtime" "^9.1.2"
-    "@fluentui/react-portal" "^9.6.3"
-    "@fluentui/react-positioning" "^9.18.5"
-    "@fluentui/react-shared-contexts" "^9.24.0"
-    "@fluentui/react-tabster" "^9.25.3"
-    "@fluentui/react-theme" "^9.1.24"
-    "@fluentui/react-utilities" "^9.22.0"
-    "@griffel/react" "^1.5.22"
+    "@fluentui/react-aria" "^9.17.8"
+    "@fluentui/react-context-selector" "^9.2.14"
+    "@fluentui/react-jsx-runtime" "^9.3.5"
+    "@fluentui/react-portal" "^9.8.10"
+    "@fluentui/react-positioning" "^9.20.12"
+    "@fluentui/react-shared-contexts" "^9.26.1"
+    "@fluentui/react-tabster" "^9.26.12"
+    "@fluentui/react-theme" "^9.2.1"
+    "@fluentui/react-utilities" "^9.26.1"
+    "@griffel/react" "^1.5.32"
     "@swc/helpers" "^0.5.1"
 
-"@fluentui/react-portal@^9.6.3":
-  version "9.6.3"
-  resolved "https://registry.yarnpkg.com/@fluentui/react-portal/-/react-portal-9.6.3.tgz#d43a0d2921d47829573ff5c960d0b6dcb4a716f4"
-  integrity sha512-Se9RCmhqFhUOr66lmrVO93NOUdA6JQ99tam0kR3E7fnw9lhc0fLOBb1RcWGGj1wgOvvgecMUHYlN9l3Jf2H/Xw==
+"@fluentui/react-portal@^9.8.10":
+  version "9.8.10"
+  resolved "https://registry.yarnpkg.com/@fluentui/react-portal/-/react-portal-9.8.10.tgz#7ddbd85c622c4beab8cc8b34cba7ed98b9603f26"
+  integrity sha512-/dNb7o8D79KAAxseAIyDIT7ZhIE5hL9Tz9dv9Zec3c+8KfzKwXp6hzr5K/gASeg82ga2xArMn4os4JcVuzvwLg==
   dependencies:
-    "@fluentui/react-shared-contexts" "^9.24.0"
-    "@fluentui/react-tabster" "^9.25.3"
-    "@fluentui/react-utilities" "^9.22.0"
-    "@griffel/react" "^1.5.22"
+    "@fluentui/react-shared-contexts" "^9.26.1"
+    "@fluentui/react-tabster" "^9.26.12"
+    "@fluentui/react-utilities" "^9.26.1"
+    "@griffel/react" "^1.5.32"
     "@swc/helpers" "^0.5.1"
 
-"@fluentui/react-positioning@^9.18.5":
-  version "9.18.5"
-  resolved "https://registry.yarnpkg.com/@fluentui/react-positioning/-/react-positioning-9.18.5.tgz#64c3d1153ce3b485d5562b747d8fe9ae4c21c56a"
-  integrity sha512-cm3ZyLFpI9zOvO66UAT45Kn2f332Vw2WXUsUF4G+8WcnXroh/9kX4Wm0CfIbM5X7OOZW08mdq6LFi+MPbD+HhQ==
+"@fluentui/react-positioning@^9.20.12":
+  version "9.20.12"
+  resolved "https://registry.yarnpkg.com/@fluentui/react-positioning/-/react-positioning-9.20.12.tgz#a2229ada98d87c52734e4f1ec9b729b460149d9f"
+  integrity sha512-d7l/4EdfPj5IA/mQ0NLytGxsPwBvx/K/h3ZoJVf6eoY5nmnLch5OKImcPYJCku4DKozXQuneVx7xNW/8TzOJEA==
   dependencies:
-    "@floating-ui/devtools" "0.2.1"
+    "@floating-ui/devtools" "^0.2.3"
     "@floating-ui/dom" "^1.6.12"
-    "@fluentui/react-shared-contexts" "^9.24.0"
-    "@fluentui/react-theme" "^9.1.24"
-    "@fluentui/react-utilities" "^9.22.0"
-    "@griffel/react" "^1.5.22"
+    "@fluentui/react-shared-contexts" "^9.26.1"
+    "@fluentui/react-theme" "^9.2.1"
+    "@fluentui/react-utilities" "^9.26.1"
+    "@griffel/react" "^1.5.32"
     "@swc/helpers" "^0.5.1"
     use-sync-external-store "^1.2.0"
 
-"@fluentui/react-progress@^9.3.5":
-  version "9.3.5"
-  resolved "https://registry.yarnpkg.com/@fluentui/react-progress/-/react-progress-9.3.5.tgz#7a4ee831e7e690508197a50e9239c25247221054"
-  integrity sha512-pg2G0scBP8U9oz1LdO5i1h3feD1UKzgsipwOT8xaOfKLOE6iEXXD/+48FApBbp13xqsgWDPza5ICCvBmWJevjQ==
+"@fluentui/react-progress@^9.4.13":
+  version "9.4.13"
+  resolved "https://registry.yarnpkg.com/@fluentui/react-progress/-/react-progress-9.4.13.tgz#92313666fbd94d3d768cbecd9e02353e309314b0"
+  integrity sha512-FebkTCKOeHoXKhvluGXXx0UCfiOhytN4CGahNlnyERaP1+x+IUWOPnEnWc97C8a5ELdSQ+6u6Wy6con2uIwW3w==
   dependencies:
-    "@fluentui/react-field" "^9.3.5"
-    "@fluentui/react-jsx-runtime" "^9.1.2"
-    "@fluentui/react-shared-contexts" "^9.24.0"
-    "@fluentui/react-theme" "^9.1.24"
-    "@fluentui/react-utilities" "^9.22.0"
-    "@griffel/react" "^1.5.22"
+    "@fluentui/react-field" "^9.4.13"
+    "@fluentui/react-jsx-runtime" "^9.3.5"
+    "@fluentui/react-shared-contexts" "^9.26.1"
+    "@fluentui/react-theme" "^9.2.1"
+    "@fluentui/react-utilities" "^9.26.1"
+    "@griffel/react" "^1.5.32"
     "@swc/helpers" "^0.5.1"
 
-"@fluentui/react-provider@^9.21.3":
-  version "9.21.3"
-  resolved "https://registry.yarnpkg.com/@fluentui/react-provider/-/react-provider-9.21.3.tgz#2cce4497ad3e1a8bb5c3cdfb3bd2fc60f1cf11b6"
-  integrity sha512-2f6hvro9o3xrIuV2LsTd4CsIPIv49J3uyDjN3psA83KSKc8LxmmduJrj5SMfZvlXLgdd8pL+Vy6ugwUCUysVDg==
+"@fluentui/react-provider@^9.22.13":
+  version "9.22.13"
+  resolved "https://registry.yarnpkg.com/@fluentui/react-provider/-/react-provider-9.22.13.tgz#b060497feb40c8d41e94f321b9020e17023bd3af"
+  integrity sha512-ZCH6HqpFGlR6wEeHjJVanJrO23mDJn2+tAkhOmakl01DNwElJH6FoP39Fyd/+k/ArBcp9XtlO4IlpG+xybZXlA==
   dependencies:
     "@fluentui/react-icons" "^2.0.245"
-    "@fluentui/react-jsx-runtime" "^9.1.2"
-    "@fluentui/react-shared-contexts" "^9.24.0"
-    "@fluentui/react-tabster" "^9.25.3"
-    "@fluentui/react-theme" "^9.1.24"
-    "@fluentui/react-utilities" "^9.22.0"
+    "@fluentui/react-jsx-runtime" "^9.3.5"
+    "@fluentui/react-shared-contexts" "^9.26.1"
+    "@fluentui/react-tabster" "^9.26.12"
+    "@fluentui/react-theme" "^9.2.1"
+    "@fluentui/react-utilities" "^9.26.1"
     "@griffel/core" "^1.16.0"
-    "@griffel/react" "^1.5.22"
+    "@griffel/react" "^1.5.32"
     "@swc/helpers" "^0.5.1"
 
-"@fluentui/react-radio@^9.4.5":
-  version "9.4.5"
-  resolved "https://registry.yarnpkg.com/@fluentui/react-radio/-/react-radio-9.4.5.tgz#fa28059a72e0c1891a069ed9fc9f4bf3eb683ff4"
-  integrity sha512-3Pr7tTJNVN69szo3jvgEz32mMChFLBYfbmOaXtjAAi9PWGBO9E5dr+HGmp+AmZMhleS6f3MSKpOXUfQ9ytaa7g==
+"@fluentui/react-radio@^9.5.13":
+  version "9.5.13"
+  resolved "https://registry.yarnpkg.com/@fluentui/react-radio/-/react-radio-9.5.13.tgz#7353a3b9d512090cbe7b04931b9ffe53baf72598"
+  integrity sha512-zU7LXVdrrhzgYzQirexPfgC9d3dkzs5AHlon9/XHHb+X2ULkWp0tvJ8PuDGWqMST7Q930iiwlgrCNaWy+rHvHg==
   dependencies:
-    "@fluentui/react-field" "^9.3.5"
-    "@fluentui/react-jsx-runtime" "^9.1.2"
-    "@fluentui/react-label" "^9.2.2"
-    "@fluentui/react-shared-contexts" "^9.24.0"
-    "@fluentui/react-tabster" "^9.25.3"
-    "@fluentui/react-theme" "^9.1.24"
-    "@fluentui/react-utilities" "^9.22.0"
-    "@griffel/react" "^1.5.22"
+    "@fluentui/react-field" "^9.4.13"
+    "@fluentui/react-jsx-runtime" "^9.3.5"
+    "@fluentui/react-label" "^9.3.13"
+    "@fluentui/react-shared-contexts" "^9.26.1"
+    "@fluentui/react-tabster" "^9.26.12"
+    "@fluentui/react-theme" "^9.2.1"
+    "@fluentui/react-utilities" "^9.26.1"
+    "@griffel/react" "^1.5.32"
     "@swc/helpers" "^0.5.1"
 
-"@fluentui/react-rating@^9.2.3":
-  version "9.2.3"
-  resolved "https://registry.yarnpkg.com/@fluentui/react-rating/-/react-rating-9.2.3.tgz#d8b4c49796b898dc1d408a5c237bb8c5716914c7"
-  integrity sha512-hm2bgdkQKBPpxao3ktHD1G45g76nYaBWxXkG2k5oxXCfFAZlaFumk0Wj8R5FnkHT56HRxpElIHXwcJp/izmMKA==
-  dependencies:
-    "@fluentui/react-icons" "^2.0.245"
-    "@fluentui/react-jsx-runtime" "^9.1.2"
-    "@fluentui/react-shared-contexts" "^9.24.0"
-    "@fluentui/react-tabster" "^9.25.3"
-    "@fluentui/react-theme" "^9.1.24"
-    "@fluentui/react-utilities" "^9.22.0"
-    "@griffel/react" "^1.5.22"
-    "@swc/helpers" "^0.5.1"
-
-"@fluentui/react-search@^9.2.5":
-  version "9.2.5"
-  resolved "https://registry.yarnpkg.com/@fluentui/react-search/-/react-search-9.2.5.tgz#11df2b418309c8642f970e7153c8066243c320b2"
-  integrity sha512-0N3ZvIYB/Y92amH934DMHr/B+PIk0bNq2m9lFKNdJTdSOlm7Ail1Txci9aKmEPniPRY1QKe1OLg/5Mb4H+VdDQ==
+"@fluentui/react-rating@^9.3.13":
+  version "9.3.13"
+  resolved "https://registry.yarnpkg.com/@fluentui/react-rating/-/react-rating-9.3.13.tgz#41e2a2030a62217c6474a4b7f0b97df6cf7d6338"
+  integrity sha512-3+FlVPXvqaE2TJUujqcZVPrepOvJz+ogTpUY5eYYFjago382wLuuU90KpvdIVigZoIdPpwFT4qLFU5Oa4ZHjZw==
   dependencies:
     "@fluentui/react-icons" "^2.0.245"
-    "@fluentui/react-input" "^9.6.5"
-    "@fluentui/react-jsx-runtime" "^9.1.2"
-    "@fluentui/react-shared-contexts" "^9.24.0"
-    "@fluentui/react-theme" "^9.1.24"
-    "@fluentui/react-utilities" "^9.22.0"
-    "@griffel/react" "^1.5.22"
+    "@fluentui/react-jsx-runtime" "^9.3.5"
+    "@fluentui/react-shared-contexts" "^9.26.1"
+    "@fluentui/react-tabster" "^9.26.12"
+    "@fluentui/react-theme" "^9.2.1"
+    "@fluentui/react-utilities" "^9.26.1"
+    "@griffel/react" "^1.5.32"
     "@swc/helpers" "^0.5.1"
 
-"@fluentui/react-select@^9.3.5":
-  version "9.3.5"
-  resolved "https://registry.yarnpkg.com/@fluentui/react-select/-/react-select-9.3.5.tgz#49e979d9388db4a0b4d74a43f7464e5f0856ef68"
-  integrity sha512-LYtyxWRUpjSY7KJcoetLVmjYR7M8MAZbF3GDcVz+vmx6UYsXDS7W/dDzSjIZ4WuVaLPecj5wZjPIGETDwefRFw==
+"@fluentui/react-search@^9.3.13":
+  version "9.3.13"
+  resolved "https://registry.yarnpkg.com/@fluentui/react-search/-/react-search-9.3.13.tgz#f46ddb4039b280da01495772bf27b4fb4ed198ce"
+  integrity sha512-gMq8iGA5Fd54GgNmUM6IUvCs0Ty4PINIevG+Nl3Lfqv04A9nzHvp45nTpES4pSGyyacXat14dL45nFVA+H0VUA==
   dependencies:
-    "@fluentui/react-field" "^9.3.5"
     "@fluentui/react-icons" "^2.0.245"
-    "@fluentui/react-jsx-runtime" "^9.1.2"
-    "@fluentui/react-shared-contexts" "^9.24.0"
-    "@fluentui/react-theme" "^9.1.24"
-    "@fluentui/react-utilities" "^9.22.0"
-    "@griffel/react" "^1.5.22"
+    "@fluentui/react-input" "^9.7.13"
+    "@fluentui/react-jsx-runtime" "^9.3.5"
+    "@fluentui/react-shared-contexts" "^9.26.1"
+    "@fluentui/react-theme" "^9.2.1"
+    "@fluentui/react-utilities" "^9.26.1"
+    "@griffel/react" "^1.5.32"
     "@swc/helpers" "^0.5.1"
 
-"@fluentui/react-shared-contexts@^9.24.0":
-  version "9.24.0"
-  resolved "https://registry.yarnpkg.com/@fluentui/react-shared-contexts/-/react-shared-contexts-9.24.0.tgz#33cf16ee3f2736e9f3a194680ee23533039e90a4"
-  integrity sha512-GA+uLv711E+YGrAP/aVB15ozvNCiuB2ZrPDC9aYF+A6sRDxoZZG8VgHjhQ/YWJfVjDXLky4ihirknzsW1sjGtg==
+"@fluentui/react-select@^9.4.13":
+  version "9.4.13"
+  resolved "https://registry.yarnpkg.com/@fluentui/react-select/-/react-select-9.4.13.tgz#d1ef10a85a2a73573fb2ae59bb496c4bb99510f7"
+  integrity sha512-DKKSMK5v4UN5Hjydvllea9tpT+ebRHUQ8/mODnSDhI2vBmNlsuSveDEU3KRmC6O/WtwREXH6vnr7t3fKE+5DCg==
   dependencies:
-    "@fluentui/react-theme" "^9.1.24"
+    "@fluentui/react-field" "^9.4.13"
+    "@fluentui/react-icons" "^2.0.245"
+    "@fluentui/react-jsx-runtime" "^9.3.5"
+    "@fluentui/react-shared-contexts" "^9.26.1"
+    "@fluentui/react-theme" "^9.2.1"
+    "@fluentui/react-utilities" "^9.26.1"
+    "@griffel/react" "^1.5.32"
     "@swc/helpers" "^0.5.1"
 
-"@fluentui/react-skeleton@^9.3.5":
-  version "9.3.5"
-  resolved "https://registry.yarnpkg.com/@fluentui/react-skeleton/-/react-skeleton-9.3.5.tgz#63745b31ad097c1a8204b1b70f6e4bc16baedf61"
-  integrity sha512-vfFQQXeywAXZ8HF25l9QKA21ehpf/zdrjznvzq18dm4358cnk+rZMuR0SzFriyb7nrw4QSHD1ry7BhR5GUFzPA==
+"@fluentui/react-shared-contexts@^9.26.1":
+  version "9.26.1"
+  resolved "https://registry.yarnpkg.com/@fluentui/react-shared-contexts/-/react-shared-contexts-9.26.1.tgz#e27f0b4be6863c2deef5d250295cc61e339fbc9a"
+  integrity sha512-Vf/NKiqx76DC2AqbMPfqoTMPDEw6xINTxQAStq8ymT3oMaf7K79uKu9PnmtFghuXf3FVYVWzIlDWvQmR1ng9zg==
   dependencies:
-    "@fluentui/react-field" "^9.3.5"
-    "@fluentui/react-jsx-runtime" "^9.1.2"
-    "@fluentui/react-shared-contexts" "^9.24.0"
-    "@fluentui/react-theme" "^9.1.24"
-    "@fluentui/react-utilities" "^9.22.0"
-    "@griffel/react" "^1.5.22"
+    "@fluentui/react-theme" "^9.2.1"
     "@swc/helpers" "^0.5.1"
 
-"@fluentui/react-slider@^9.4.5":
-  version "9.4.5"
-  resolved "https://registry.yarnpkg.com/@fluentui/react-slider/-/react-slider-9.4.5.tgz#5e66e74d86fee133f4eaacb6f68a3a1e0ff729c8"
-  integrity sha512-fgopChSH7I/i/SNr9PResVx7M/93uhi63FxQV1wUhnV4G8TwSZwtvwfnqSJPQKgBfFcqFUebguZOBRew9BkFAQ==
+"@fluentui/react-skeleton@^9.4.13":
+  version "9.4.13"
+  resolved "https://registry.yarnpkg.com/@fluentui/react-skeleton/-/react-skeleton-9.4.13.tgz#114b7220ed6eb0ffb2663f5d0d6ec9d7f75fd139"
+  integrity sha512-S7n/fdtBXcSNeTTI5VwD7OedMzAruXIHy1/aiSUFMkdzK+BZ2RcDbgW7dXxcTWV617uvE9CagBVkju+XxJHG4g==
   dependencies:
-    "@fluentui/react-field" "^9.3.5"
-    "@fluentui/react-jsx-runtime" "^9.1.2"
-    "@fluentui/react-shared-contexts" "^9.24.0"
-    "@fluentui/react-tabster" "^9.25.3"
-    "@fluentui/react-theme" "^9.1.24"
-    "@fluentui/react-utilities" "^9.22.0"
-    "@griffel/react" "^1.5.22"
+    "@fluentui/react-field" "^9.4.13"
+    "@fluentui/react-jsx-runtime" "^9.3.5"
+    "@fluentui/react-shared-contexts" "^9.26.1"
+    "@fluentui/react-theme" "^9.2.1"
+    "@fluentui/react-utilities" "^9.26.1"
+    "@griffel/react" "^1.5.32"
     "@swc/helpers" "^0.5.1"
 
-"@fluentui/react-spinbutton@^9.4.5":
-  version "9.4.5"
-  resolved "https://registry.yarnpkg.com/@fluentui/react-spinbutton/-/react-spinbutton-9.4.5.tgz#808b612542d480043fa31f46b0d2efebd133b764"
-  integrity sha512-FqciX5QF60nedum5Yq5/VL4+8M32of0z1TB7DQCNqM166atoKdQoJZAQTmKPzcMUc1wqdpY/dpI/qyGe+yZfjQ==
+"@fluentui/react-slider@^9.5.13":
+  version "9.5.13"
+  resolved "https://registry.yarnpkg.com/@fluentui/react-slider/-/react-slider-9.5.13.tgz#dcefe09e55c5b2d5507999dfa532ff8bd5f6032a"
+  integrity sha512-4A6Qs4pqCm5ZohuWuXeq9geZQb/lEXyuCFfgzIz0dGHXKSa8zEsjXfXZvQgz6OS/FcSAMm0ETAVtSDvS38BCjg==
+  dependencies:
+    "@fluentui/react-field" "^9.4.13"
+    "@fluentui/react-jsx-runtime" "^9.3.5"
+    "@fluentui/react-shared-contexts" "^9.26.1"
+    "@fluentui/react-tabster" "^9.26.12"
+    "@fluentui/react-theme" "^9.2.1"
+    "@fluentui/react-utilities" "^9.26.1"
+    "@griffel/react" "^1.5.32"
+    "@swc/helpers" "^0.5.1"
+
+"@fluentui/react-spinbutton@^9.5.13":
+  version "9.5.13"
+  resolved "https://registry.yarnpkg.com/@fluentui/react-spinbutton/-/react-spinbutton-9.5.13.tgz#9f7f3bf0b2ce200e1d4db8cccd879d88da4d8e8c"
+  integrity sha512-/YC74Ikfp8MtxTmQpwaTCTKBRLzTyLbV3hGrGI23d8w7oRvOoAn3NQMZpNSIEtAS/myU8zJDbQg2RvWJ7uWrIA==
   dependencies:
     "@fluentui/keyboard-keys" "^9.0.8"
-    "@fluentui/react-field" "^9.3.5"
+    "@fluentui/react-field" "^9.4.13"
     "@fluentui/react-icons" "^2.0.245"
-    "@fluentui/react-jsx-runtime" "^9.1.2"
-    "@fluentui/react-shared-contexts" "^9.24.0"
-    "@fluentui/react-theme" "^9.1.24"
-    "@fluentui/react-utilities" "^9.22.0"
-    "@griffel/react" "^1.5.22"
+    "@fluentui/react-jsx-runtime" "^9.3.5"
+    "@fluentui/react-shared-contexts" "^9.26.1"
+    "@fluentui/react-theme" "^9.2.1"
+    "@fluentui/react-utilities" "^9.26.1"
+    "@griffel/react" "^1.5.32"
     "@swc/helpers" "^0.5.1"
 
-"@fluentui/react-spinner@^9.6.2":
-  version "9.6.2"
-  resolved "https://registry.yarnpkg.com/@fluentui/react-spinner/-/react-spinner-9.6.2.tgz#2127e73d2bc9c61caf7f9cbf5219d0212b7206d4"
-  integrity sha512-HxgUQ2ZJtiGqMFlln5WicE/++89NRCELQbkxRvmJapqbYkXI108Cz/JF2RaLyWSYMEyaxHUd1sdxbCEOuRegpw==
+"@fluentui/react-spinner@^9.7.13":
+  version "9.7.13"
+  resolved "https://registry.yarnpkg.com/@fluentui/react-spinner/-/react-spinner-9.7.13.tgz#0f8603cdf9391bec85ba58c9ebd8834bc565fa5f"
+  integrity sha512-+F51WwXVjuc6lvJEz+TLMq2FJ7ttvh3tBNUv/MCFTtq3raJon+bAoM52RxVoLT8PMRtGtYDi0NIsB2F3ULVacA==
   dependencies:
-    "@fluentui/react-jsx-runtime" "^9.1.2"
-    "@fluentui/react-label" "^9.2.2"
-    "@fluentui/react-shared-contexts" "^9.24.0"
-    "@fluentui/react-theme" "^9.1.24"
-    "@fluentui/react-utilities" "^9.22.0"
-    "@griffel/react" "^1.5.22"
+    "@fluentui/react-jsx-runtime" "^9.3.5"
+    "@fluentui/react-label" "^9.3.13"
+    "@fluentui/react-shared-contexts" "^9.26.1"
+    "@fluentui/react-theme" "^9.2.1"
+    "@fluentui/react-utilities" "^9.26.1"
+    "@griffel/react" "^1.5.32"
     "@swc/helpers" "^0.5.1"
 
-"@fluentui/react-swatch-picker@^9.3.5":
-  version "9.3.5"
-  resolved "https://registry.yarnpkg.com/@fluentui/react-swatch-picker/-/react-swatch-picker-9.3.5.tgz#4b016e78d0be73e85e392319c77c90679fc871d6"
-  integrity sha512-dN6jZN34w9V4mKKtro4QtoCquBQIHJZzjrzb7QicG2MrcxIAtR1B44IN4/q2aA040/Ke95YoCW0+NiO84Y/foA==
+"@fluentui/react-swatch-picker@^9.4.13":
+  version "9.4.13"
+  resolved "https://registry.yarnpkg.com/@fluentui/react-swatch-picker/-/react-swatch-picker-9.4.13.tgz#f9725f37bbf83e50ac658d6ac0b9d19a431e68a3"
+  integrity sha512-JPPhwNQG4lEdWHit2evJmjPqVh9xGveuqEiS/Uovxvp5R4jpEiinRpDCVndqV7fNWzhSjb1BDUbIQsbGVWHuXQ==
   dependencies:
-    "@fluentui/react-context-selector" "^9.2.2"
-    "@fluentui/react-field" "^9.3.5"
+    "@fluentui/react-context-selector" "^9.2.14"
+    "@fluentui/react-field" "^9.4.13"
     "@fluentui/react-icons" "^2.0.245"
-    "@fluentui/react-jsx-runtime" "^9.1.2"
-    "@fluentui/react-shared-contexts" "^9.24.0"
-    "@fluentui/react-tabster" "^9.25.3"
-    "@fluentui/react-theme" "^9.1.24"
-    "@fluentui/react-utilities" "^9.22.0"
-    "@griffel/react" "^1.5.22"
+    "@fluentui/react-jsx-runtime" "^9.3.5"
+    "@fluentui/react-shared-contexts" "^9.26.1"
+    "@fluentui/react-tabster" "^9.26.12"
+    "@fluentui/react-theme" "^9.2.1"
+    "@fluentui/react-utilities" "^9.26.1"
+    "@griffel/react" "^1.5.32"
     "@swc/helpers" "^0.5.1"
 
-"@fluentui/react-switch@^9.3.5":
-  version "9.3.5"
-  resolved "https://registry.yarnpkg.com/@fluentui/react-switch/-/react-switch-9.3.5.tgz#e865f9db6ed5fb480484177aa582ad66bf67d799"
-  integrity sha512-t0fb0IGT4T3FZVW7maCGG72dr2SEVji7JNeZbXvWbq4KNY5LmFgkVzq0lzzH03pLr9msFPNZwNJXXqBCWANMoQ==
+"@fluentui/react-switch@^9.5.2":
+  version "9.5.2"
+  resolved "https://registry.yarnpkg.com/@fluentui/react-switch/-/react-switch-9.5.2.tgz#2ca03042fefaf22584627955ad677e6a245603dd"
+  integrity sha512-VNnJGBMA+hxv0evjkjehZGXzAFXiKMa/t5MxM1ep3RsqUtL47CXWSDmdG2yUo9eP53LDlv3d0CaFWGdL2WdWcw==
   dependencies:
-    "@fluentui/react-field" "^9.3.5"
+    "@fluentui/react-field" "^9.4.13"
     "@fluentui/react-icons" "^2.0.245"
-    "@fluentui/react-jsx-runtime" "^9.1.2"
-    "@fluentui/react-label" "^9.2.2"
-    "@fluentui/react-shared-contexts" "^9.24.0"
-    "@fluentui/react-tabster" "^9.25.3"
-    "@fluentui/react-theme" "^9.1.24"
-    "@fluentui/react-utilities" "^9.22.0"
-    "@griffel/react" "^1.5.22"
+    "@fluentui/react-jsx-runtime" "^9.3.5"
+    "@fluentui/react-label" "^9.3.13"
+    "@fluentui/react-shared-contexts" "^9.26.1"
+    "@fluentui/react-tabster" "^9.26.12"
+    "@fluentui/react-theme" "^9.2.1"
+    "@fluentui/react-utilities" "^9.26.1"
+    "@griffel/react" "^1.5.32"
     "@swc/helpers" "^0.5.1"
 
-"@fluentui/react-table@^9.17.5":
-  version "9.17.5"
-  resolved "https://registry.yarnpkg.com/@fluentui/react-table/-/react-table-9.17.5.tgz#6c65adef1f89d6c545f416d0a769962c8dbbf07a"
-  integrity sha512-UmyDuKge4/IXFxPWLyCuysUDNznxywLQKzKtH6FAUmG7GB+FDCx5O2wMf2aDpof8i6gzXlYfJIytZyNqWc/l5Q==
+"@fluentui/react-table@^9.19.7":
+  version "9.19.7"
+  resolved "https://registry.yarnpkg.com/@fluentui/react-table/-/react-table-9.19.7.tgz#4d25c038bfa63487578db000e9c2323c1f8989a8"
+  integrity sha512-Yv1mR5A5SLO5AAaLDVbg9PzrBYibJR4xjYCYpjX3GG2dkCo2JG9USSNs8sRqHhNcEACRt7SHosZ4ISFCKAwy8g==
   dependencies:
     "@fluentui/keyboard-keys" "^9.0.8"
-    "@fluentui/react-aria" "^9.15.3"
-    "@fluentui/react-avatar" "^9.8.5"
-    "@fluentui/react-checkbox" "^9.4.5"
-    "@fluentui/react-context-selector" "^9.2.2"
+    "@fluentui/react-aria" "^9.17.8"
+    "@fluentui/react-avatar" "^9.9.14"
+    "@fluentui/react-checkbox" "^9.5.13"
+    "@fluentui/react-context-selector" "^9.2.14"
     "@fluentui/react-icons" "^2.0.245"
-    "@fluentui/react-jsx-runtime" "^9.1.2"
-    "@fluentui/react-radio" "^9.4.5"
-    "@fluentui/react-shared-contexts" "^9.24.0"
-    "@fluentui/react-tabster" "^9.25.3"
-    "@fluentui/react-theme" "^9.1.24"
-    "@fluentui/react-utilities" "^9.22.0"
-    "@griffel/react" "^1.5.22"
+    "@fluentui/react-jsx-runtime" "^9.3.5"
+    "@fluentui/react-radio" "^9.5.13"
+    "@fluentui/react-shared-contexts" "^9.26.1"
+    "@fluentui/react-tabster" "^9.26.12"
+    "@fluentui/react-theme" "^9.2.1"
+    "@fluentui/react-utilities" "^9.26.1"
+    "@griffel/react" "^1.5.32"
     "@swc/helpers" "^0.5.1"
 
-"@fluentui/react-tabs@^9.8.3":
-  version "9.8.3"
-  resolved "https://registry.yarnpkg.com/@fluentui/react-tabs/-/react-tabs-9.8.3.tgz#f4158ed76c93ca86a782176451b5dd3b3a83e565"
-  integrity sha512-UGcJoz6hbYmxC0yPmGJ3wls3bm3p/ROF6p/PzRvk3ceKXpQHiXElC2TIDgm0VPwIaA0HvYl+9AptSlLtdQe6EQ==
+"@fluentui/react-tabs@^9.11.0":
+  version "9.11.0"
+  resolved "https://registry.yarnpkg.com/@fluentui/react-tabs/-/react-tabs-9.11.0.tgz#d1f553da4a37cf08622d58b16535ecffaf69f32f"
+  integrity sha512-n5L5InLH/9R6bPnXc6OtKE1Y3SppBxz4zDwwjRR9D+yMWYG7AhAWcJzERPqZHdjmtaE11YTlbJSu5mzpyuQ8GA==
   dependencies:
-    "@fluentui/react-context-selector" "^9.2.2"
-    "@fluentui/react-jsx-runtime" "^9.1.2"
-    "@fluentui/react-shared-contexts" "^9.24.0"
-    "@fluentui/react-tabster" "^9.25.3"
-    "@fluentui/react-theme" "^9.1.24"
-    "@fluentui/react-utilities" "^9.22.0"
-    "@griffel/react" "^1.5.22"
+    "@fluentui/react-context-selector" "^9.2.14"
+    "@fluentui/react-jsx-runtime" "^9.3.5"
+    "@fluentui/react-shared-contexts" "^9.26.1"
+    "@fluentui/react-tabster" "^9.26.12"
+    "@fluentui/react-theme" "^9.2.1"
+    "@fluentui/react-utilities" "^9.26.1"
+    "@griffel/react" "^1.5.32"
     "@swc/helpers" "^0.5.1"
 
-"@fluentui/react-tabster@^9.21.0", "@fluentui/react-tabster@^9.21.5", "@fluentui/react-tabster@^9.25.3":
-  version "9.25.3"
-  resolved "https://registry.yarnpkg.com/@fluentui/react-tabster/-/react-tabster-9.25.3.tgz#38aac35aae221b3d2b290677b11a636f0122455c"
-  integrity sha512-y5sNkYqZP3CaQLRfWwqqlenb5TGjb8lAExr68QYkuwzAgvqlNguxTbYM2PSgWG14tfqmW8cG9UxQdp9LGw2Nfw==
+"@fluentui/react-tabster@^9.26.12":
+  version "9.26.12"
+  resolved "https://registry.yarnpkg.com/@fluentui/react-tabster/-/react-tabster-9.26.12.tgz#fdc25171518bef6241072afdbe4ede60385d32b0"
+  integrity sha512-CuAZ04Vokfvo3oE2wpceGPOCH8yIeLukuukjzrs6YidOOdmOC75sbnrAWm7I6min3+xLr26XLM50Zh3KDK7row==
   dependencies:
-    "@fluentui/react-shared-contexts" "^9.24.0"
-    "@fluentui/react-theme" "^9.1.24"
-    "@fluentui/react-utilities" "^9.22.0"
-    "@griffel/react" "^1.5.22"
+    "@fluentui/react-shared-contexts" "^9.26.1"
+    "@fluentui/react-theme" "^9.2.1"
+    "@fluentui/react-utilities" "^9.26.1"
+    "@griffel/react" "^1.5.32"
     "@swc/helpers" "^0.5.1"
     keyborg "^2.6.0"
     tabster "^8.5.5"
 
-"@fluentui/react-tag-picker@^9.6.5":
-  version "9.6.5"
-  resolved "https://registry.yarnpkg.com/@fluentui/react-tag-picker/-/react-tag-picker-9.6.5.tgz#1c35951e38caba183727fececd77e2be2340c1ae"
-  integrity sha512-2p8hGsLzW4b8gHms/Zj6lVDXFL5+pAMIbBrolVnsvpy65+iuthSCFjKQWy/9z/WcPSr0r5WxQpU0b+kWdknlBA==
+"@fluentui/react-tag-picker@^9.7.15":
+  version "9.7.15"
+  resolved "https://registry.yarnpkg.com/@fluentui/react-tag-picker/-/react-tag-picker-9.7.15.tgz#b14424fb6dc3c69bcace3db2626ef21e08bd5c7c"
+  integrity sha512-YdnufpLBF2b+/GP/tcZP5kXnM0RXUzT42O5aBGSEUOWxg9zuOds5dt7jWON3TCQgL27WwT+EQT2YRllXH4BxlA==
   dependencies:
     "@fluentui/keyboard-keys" "^9.0.8"
-    "@fluentui/react-aria" "^9.15.3"
-    "@fluentui/react-combobox" "^9.15.5"
-    "@fluentui/react-context-selector" "^9.2.2"
-    "@fluentui/react-field" "^9.3.5"
+    "@fluentui/react-aria" "^9.17.8"
+    "@fluentui/react-combobox" "^9.16.14"
+    "@fluentui/react-context-selector" "^9.2.14"
+    "@fluentui/react-field" "^9.4.13"
     "@fluentui/react-icons" "^2.0.245"
-    "@fluentui/react-jsx-runtime" "^9.1.2"
-    "@fluentui/react-portal" "^9.6.3"
-    "@fluentui/react-positioning" "^9.18.5"
-    "@fluentui/react-shared-contexts" "^9.24.0"
-    "@fluentui/react-tabster" "^9.25.3"
-    "@fluentui/react-tags" "^9.6.5"
-    "@fluentui/react-theme" "^9.1.24"
-    "@fluentui/react-utilities" "^9.22.0"
-    "@griffel/react" "^1.5.22"
+    "@fluentui/react-jsx-runtime" "^9.3.5"
+    "@fluentui/react-portal" "^9.8.10"
+    "@fluentui/react-positioning" "^9.20.12"
+    "@fluentui/react-shared-contexts" "^9.26.1"
+    "@fluentui/react-tabster" "^9.26.12"
+    "@fluentui/react-tags" "^9.7.14"
+    "@fluentui/react-theme" "^9.2.1"
+    "@fluentui/react-utilities" "^9.26.1"
+    "@griffel/react" "^1.5.32"
     "@swc/helpers" "^0.5.1"
 
-"@fluentui/react-tags@^9.6.5":
-  version "9.6.5"
-  resolved "https://registry.yarnpkg.com/@fluentui/react-tags/-/react-tags-9.6.5.tgz#3910984f9ad748d526b964ef5637bfb121d4a1d4"
-  integrity sha512-2o2srYdl36IZixqA+5b8809+QZMos2vYLE2qvfN0kPUa+D/m4MitrKReMxd0KNEJ9jn6qwBCmijSbyMkrEhWdw==
+"@fluentui/react-tags@^9.7.14":
+  version "9.7.14"
+  resolved "https://registry.yarnpkg.com/@fluentui/react-tags/-/react-tags-9.7.14.tgz#f5d290609d236877f70ed4b98d80cb016c5d55b5"
+  integrity sha512-qdjIF3QSA0JZkeAEsi8D2tl5pBJVjT5b1WA7w0SldenyTVnmRpFhqipEUwc1M4SEwSxZiQhmfhHOG6bdQuPTqg==
   dependencies:
     "@fluentui/keyboard-keys" "^9.0.8"
-    "@fluentui/react-aria" "^9.15.3"
-    "@fluentui/react-avatar" "^9.8.5"
+    "@fluentui/react-aria" "^9.17.8"
+    "@fluentui/react-avatar" "^9.9.14"
     "@fluentui/react-icons" "^2.0.245"
-    "@fluentui/react-jsx-runtime" "^9.1.2"
-    "@fluentui/react-shared-contexts" "^9.24.0"
-    "@fluentui/react-tabster" "^9.25.3"
-    "@fluentui/react-theme" "^9.1.24"
-    "@fluentui/react-utilities" "^9.22.0"
-    "@griffel/react" "^1.5.22"
+    "@fluentui/react-jsx-runtime" "^9.3.5"
+    "@fluentui/react-shared-contexts" "^9.26.1"
+    "@fluentui/react-tabster" "^9.26.12"
+    "@fluentui/react-theme" "^9.2.1"
+    "@fluentui/react-utilities" "^9.26.1"
+    "@griffel/react" "^1.5.32"
     "@swc/helpers" "^0.5.1"
 
-"@fluentui/react-teaching-popover@^9.5.5":
-  version "9.5.5"
-  resolved "https://registry.yarnpkg.com/@fluentui/react-teaching-popover/-/react-teaching-popover-9.5.5.tgz#0717b8f2e08bf25c53f0ceb7210eae9bb1a9e13c"
-  integrity sha512-o2or4RT4hRX1Bu4bqIu4RuTxzMzDzwYq6MQPOSgmU2DERuPgfnz2h6mtWG7U7ooOBHx1kb2zIxwwCEunmH9Cnw==
+"@fluentui/react-teaching-popover@^9.6.15":
+  version "9.6.15"
+  resolved "https://registry.yarnpkg.com/@fluentui/react-teaching-popover/-/react-teaching-popover-9.6.15.tgz#33956008b1fc013e1b8be6758dcc575f6ae1f8d0"
+  integrity sha512-l455X7DOVovHjXcTSKakCHnIKyE1t2djjn9g4onMMclNSTw9durJiP7NgZjeni7q3H+fdQH8EC8cPo0h3xoFpA==
   dependencies:
-    "@fluentui/react-aria" "^9.15.3"
-    "@fluentui/react-button" "^9.5.3"
-    "@fluentui/react-context-selector" "^9.2.2"
+    "@fluentui/react-aria" "^9.17.8"
+    "@fluentui/react-button" "^9.8.0"
+    "@fluentui/react-context-selector" "^9.2.14"
     "@fluentui/react-icons" "^2.0.245"
-    "@fluentui/react-jsx-runtime" "^9.1.2"
-    "@fluentui/react-popover" "^9.11.5"
-    "@fluentui/react-shared-contexts" "^9.24.0"
-    "@fluentui/react-tabster" "^9.25.3"
-    "@fluentui/react-theme" "^9.1.24"
-    "@fluentui/react-utilities" "^9.22.0"
-    "@griffel/react" "^1.5.22"
+    "@fluentui/react-jsx-runtime" "^9.3.5"
+    "@fluentui/react-popover" "^9.13.0"
+    "@fluentui/react-shared-contexts" "^9.26.1"
+    "@fluentui/react-tabster" "^9.26.12"
+    "@fluentui/react-theme" "^9.2.1"
+    "@fluentui/react-utilities" "^9.26.1"
+    "@griffel/react" "^1.5.32"
     "@swc/helpers" "^0.5.1"
     use-sync-external-store "^1.2.0"
 
-"@fluentui/react-text@^9.5.2":
-  version "9.5.2"
-  resolved "https://registry.yarnpkg.com/@fluentui/react-text/-/react-text-9.5.2.tgz#b2445b1fc7c3012c13108214bcd8ab44ae78d745"
-  integrity sha512-zhTBiy6k61e/my3VbTvFGlvOO6sQ3umFA3CTrvTuTB093giN6OqQ5rvHky2XwEQiVad9WoQ14MPgO0K0ORLluQ==
+"@fluentui/react-text@^9.6.13":
+  version "9.6.13"
+  resolved "https://registry.yarnpkg.com/@fluentui/react-text/-/react-text-9.6.13.tgz#b5b3f4ce86057f91681208cc34a458565c110ee4"
+  integrity sha512-THLXPS5vMx4lU6dZGJw/BvZeaKjOOKUs+z74mBiTPRYlWb94DKYaN2jDMtwVCTxpvIOTz8JJ/pKLJxhG4XWLkw==
   dependencies:
-    "@fluentui/react-jsx-runtime" "^9.1.2"
-    "@fluentui/react-shared-contexts" "^9.24.0"
-    "@fluentui/react-theme" "^9.1.24"
-    "@fluentui/react-utilities" "^9.22.0"
-    "@griffel/react" "^1.5.22"
+    "@fluentui/react-jsx-runtime" "^9.3.5"
+    "@fluentui/react-shared-contexts" "^9.26.1"
+    "@fluentui/react-theme" "^9.2.1"
+    "@fluentui/react-utilities" "^9.26.1"
+    "@griffel/react" "^1.5.32"
     "@swc/helpers" "^0.5.1"
 
-"@fluentui/react-textarea@^9.5.5":
-  version "9.5.5"
-  resolved "https://registry.yarnpkg.com/@fluentui/react-textarea/-/react-textarea-9.5.5.tgz#828102f7c077415778ae474ac809375c751baca8"
-  integrity sha512-2RX6B0X4KVOC+BP90kHjWvdjPZ9Et9DjG230bBGZZnE41HG95VPJ4UeoMmZJdHW3BEGhvH5t0kvNxwaY2ZbPuA==
+"@fluentui/react-textarea@^9.6.13":
+  version "9.6.13"
+  resolved "https://registry.yarnpkg.com/@fluentui/react-textarea/-/react-textarea-9.6.13.tgz#ec9abc80752f8f483d8d7b70138bb496a0c92982"
+  integrity sha512-+aMK5pmSV7tifI7X7uWAZJmSTsF+omqql1kYymRQnwcTkJLmjUN2cNIBV4nRE35TuKwjlzhvovnHNX+KCXv0PA==
   dependencies:
-    "@fluentui/react-field" "^9.3.5"
-    "@fluentui/react-jsx-runtime" "^9.1.2"
-    "@fluentui/react-shared-contexts" "^9.24.0"
-    "@fluentui/react-theme" "^9.1.24"
-    "@fluentui/react-utilities" "^9.22.0"
-    "@griffel/react" "^1.5.22"
+    "@fluentui/react-field" "^9.4.13"
+    "@fluentui/react-jsx-runtime" "^9.3.5"
+    "@fluentui/react-shared-contexts" "^9.26.1"
+    "@fluentui/react-theme" "^9.2.1"
+    "@fluentui/react-utilities" "^9.26.1"
+    "@griffel/react" "^1.5.32"
     "@swc/helpers" "^0.5.1"
 
-"@fluentui/react-theme@^9.1.19", "@fluentui/react-theme@^9.1.24":
-  version "9.1.24"
-  resolved "https://registry.npmjs.org/@fluentui/react-theme/-/react-theme-9.1.24.tgz"
-  integrity sha512-OhVKYD7CMYHxzJEn4PtIszledj8hbQJNWBMfIZsp4Sytdp9vCi0txIQUx4BhS1WqtQPhNGCF16eW9Q3NRrnIrQ==
+"@fluentui/react-theme@^9.2.1":
+  version "9.2.1"
+  resolved "https://registry.yarnpkg.com/@fluentui/react-theme/-/react-theme-9.2.1.tgz#d77e94ecc8eda322437b61d8dfa2fd16791c37da"
+  integrity sha512-lJxfz7LmmglFz+c9C41qmMqaRRZZUPtPPl9DWQ79vH+JwZd4dkN7eA78OTRwcGCOTPEKoLTX72R+EFaWEDlX+w==
   dependencies:
-    "@fluentui/tokens" "1.0.0-alpha.21"
+    "@fluentui/tokens" "1.0.0-alpha.23"
     "@swc/helpers" "^0.5.1"
 
-"@fluentui/react-toast@^9.5.3":
-  version "9.5.3"
-  resolved "https://registry.yarnpkg.com/@fluentui/react-toast/-/react-toast-9.5.3.tgz#ade30dd6efdbe17a938d9bfa80b82bbc95d0768c"
-  integrity sha512-OuYcQHbOGyt2fV1Xadf3Asnu030M6zkwlx7CffB1TCqAPxjEcV4266WB91O1HrQFstOn4C6wVLPjt1z3UXYYqw==
+"@fluentui/react-toast@^9.7.11":
+  version "9.7.11"
+  resolved "https://registry.yarnpkg.com/@fluentui/react-toast/-/react-toast-9.7.11.tgz#255295e097ef684f8fbdcb30470c03ae08280f91"
+  integrity sha512-iHG+ButeEYoZs7Uw5yicImgJHOGe5cud+bLhdRhn/kse+fddi7LE8R18VlM0yCU2fCM1hEj1lK1zKqdemM9kwQ==
   dependencies:
     "@fluentui/keyboard-keys" "^9.0.8"
-    "@fluentui/react-aria" "^9.15.3"
+    "@fluentui/react-aria" "^9.17.8"
     "@fluentui/react-icons" "^2.0.245"
-    "@fluentui/react-jsx-runtime" "^9.1.2"
-    "@fluentui/react-motion" "^9.9.0"
-    "@fluentui/react-motion-components-preview" "^0.6.2"
-    "@fluentui/react-portal" "^9.6.3"
-    "@fluentui/react-shared-contexts" "^9.24.0"
-    "@fluentui/react-tabster" "^9.25.3"
-    "@fluentui/react-theme" "^9.1.24"
-    "@fluentui/react-utilities" "^9.22.0"
-    "@griffel/react" "^1.5.22"
+    "@fluentui/react-jsx-runtime" "^9.3.5"
+    "@fluentui/react-motion" "^9.11.6"
+    "@fluentui/react-motion-components-preview" "^0.15.0"
+    "@fluentui/react-portal" "^9.8.10"
+    "@fluentui/react-shared-contexts" "^9.26.1"
+    "@fluentui/react-tabster" "^9.26.12"
+    "@fluentui/react-theme" "^9.2.1"
+    "@fluentui/react-utilities" "^9.26.1"
+    "@griffel/react" "^1.5.32"
     "@swc/helpers" "^0.5.1"
 
-"@fluentui/react-toolbar@^9.5.5":
-  version "9.5.5"
-  resolved "https://registry.yarnpkg.com/@fluentui/react-toolbar/-/react-toolbar-9.5.5.tgz#2b70c7f007bb978ca44a6686eb5133f1d34f6b91"
-  integrity sha512-6pRtXczGDTfdr7h7UuyhK/K1RhXRTXh1s076/qOtmqN8WoVQOE5h68QOnKRarrmIvpac1gxJjhhK/Eik8/k2cQ==
+"@fluentui/react-toolbar@^9.7.1":
+  version "9.7.1"
+  resolved "https://registry.yarnpkg.com/@fluentui/react-toolbar/-/react-toolbar-9.7.1.tgz#eb032bca138040db86aed948969a39da999afd8e"
+  integrity sha512-fzgW+/1kncItmbLIUJ1vvbmo6ONyK3ExSbayQjs8oAMhfjk9VvW8uRODDY6vfh4yogeKX4rlg1S0aiHOgiNi4w==
   dependencies:
-    "@fluentui/react-button" "^9.5.3"
-    "@fluentui/react-context-selector" "^9.2.2"
-    "@fluentui/react-divider" "^9.3.2"
-    "@fluentui/react-jsx-runtime" "^9.1.2"
-    "@fluentui/react-radio" "^9.4.5"
-    "@fluentui/react-shared-contexts" "^9.24.0"
-    "@fluentui/react-tabster" "^9.25.3"
-    "@fluentui/react-theme" "^9.1.24"
-    "@fluentui/react-utilities" "^9.22.0"
-    "@griffel/react" "^1.5.22"
+    "@fluentui/react-button" "^9.8.0"
+    "@fluentui/react-context-selector" "^9.2.14"
+    "@fluentui/react-divider" "^9.6.0"
+    "@fluentui/react-jsx-runtime" "^9.3.5"
+    "@fluentui/react-radio" "^9.5.13"
+    "@fluentui/react-shared-contexts" "^9.26.1"
+    "@fluentui/react-tabster" "^9.26.12"
+    "@fluentui/react-theme" "^9.2.1"
+    "@fluentui/react-utilities" "^9.26.1"
+    "@griffel/react" "^1.5.32"
     "@swc/helpers" "^0.5.1"
 
-"@fluentui/react-tooltip@^9.7.5":
-  version "9.7.5"
-  resolved "https://registry.yarnpkg.com/@fluentui/react-tooltip/-/react-tooltip-9.7.5.tgz#fbd23d156051cc02eaddf86f587ac35e9cca5081"
-  integrity sha512-G1FJsLItuMd1F/zXuRSqnwPN9OdkevmKrxngBdTw0x+HTAxDFoXCsCE++8E9jHLn0S3Z0CWOtUIqoZahCCEW0Q==
-  dependencies:
-    "@fluentui/keyboard-keys" "^9.0.8"
-    "@fluentui/react-jsx-runtime" "^9.1.2"
-    "@fluentui/react-portal" "^9.6.3"
-    "@fluentui/react-positioning" "^9.18.5"
-    "@fluentui/react-shared-contexts" "^9.24.0"
-    "@fluentui/react-tabster" "^9.25.3"
-    "@fluentui/react-theme" "^9.1.24"
-    "@fluentui/react-utilities" "^9.22.0"
-    "@griffel/react" "^1.5.22"
-    "@swc/helpers" "^0.5.1"
-
-"@fluentui/react-tree@^9.11.5":
-  version "9.11.5"
-  resolved "https://registry.yarnpkg.com/@fluentui/react-tree/-/react-tree-9.11.5.tgz#2c975021091b7ca77fe95e3419291daa4cbdc13c"
-  integrity sha512-XinCcIr34cbGFzLk4kS9egI/P5kRwtb+JfTOq+ZI94nawNO9WA7cbpLxWYKDxQg1x92fyANPG8w648DCtddOOQ==
+"@fluentui/react-tooltip@^9.9.0":
+  version "9.9.0"
+  resolved "https://registry.yarnpkg.com/@fluentui/react-tooltip/-/react-tooltip-9.9.0.tgz#dd6f1107b39c079e7929ba219f692d7d63345069"
+  integrity sha512-v7Umx9PvzZ53BEDQmLNysoY+/7NchnsQjUbbWO2EEPWZJp6xKkvDNSrXxm7YzOBorDhNBsIc/FSSdcZcCBqysA==
   dependencies:
     "@fluentui/keyboard-keys" "^9.0.8"
-    "@fluentui/react-aria" "^9.15.3"
-    "@fluentui/react-avatar" "^9.8.5"
-    "@fluentui/react-button" "^9.5.3"
-    "@fluentui/react-checkbox" "^9.4.5"
-    "@fluentui/react-context-selector" "^9.2.2"
+    "@fluentui/react-jsx-runtime" "^9.3.5"
+    "@fluentui/react-portal" "^9.8.10"
+    "@fluentui/react-positioning" "^9.20.12"
+    "@fluentui/react-shared-contexts" "^9.26.1"
+    "@fluentui/react-tabster" "^9.26.12"
+    "@fluentui/react-theme" "^9.2.1"
+    "@fluentui/react-utilities" "^9.26.1"
+    "@griffel/react" "^1.5.32"
+    "@swc/helpers" "^0.5.1"
+
+"@fluentui/react-tree@^9.15.9":
+  version "9.15.9"
+  resolved "https://registry.yarnpkg.com/@fluentui/react-tree/-/react-tree-9.15.9.tgz#4c24db11dd781dc9a7684acf3e773de4b6b2769b"
+  integrity sha512-+WXRFwV5TvjBCVYdghuvA73IBvDhzPyPKZurlfxZbAM4m3rAwsvJfbAKCJEnlferkBFPmskAldWcQWYVfryGSg==
+  dependencies:
+    "@fluentui/keyboard-keys" "^9.0.8"
+    "@fluentui/react-aria" "^9.17.8"
+    "@fluentui/react-avatar" "^9.9.14"
+    "@fluentui/react-button" "^9.8.0"
+    "@fluentui/react-checkbox" "^9.5.13"
+    "@fluentui/react-context-selector" "^9.2.14"
     "@fluentui/react-icons" "^2.0.245"
-    "@fluentui/react-jsx-runtime" "^9.1.2"
-    "@fluentui/react-motion" "^9.9.0"
-    "@fluentui/react-motion-components-preview" "^0.6.2"
-    "@fluentui/react-radio" "^9.4.5"
-    "@fluentui/react-shared-contexts" "^9.24.0"
-    "@fluentui/react-tabster" "^9.25.3"
-    "@fluentui/react-theme" "^9.1.24"
-    "@fluentui/react-utilities" "^9.22.0"
-    "@griffel/react" "^1.5.22"
+    "@fluentui/react-jsx-runtime" "^9.3.5"
+    "@fluentui/react-motion" "^9.11.6"
+    "@fluentui/react-motion-components-preview" "^0.15.0"
+    "@fluentui/react-radio" "^9.5.13"
+    "@fluentui/react-shared-contexts" "^9.26.1"
+    "@fluentui/react-tabster" "^9.26.12"
+    "@fluentui/react-theme" "^9.2.1"
+    "@fluentui/react-utilities" "^9.26.1"
+    "@griffel/react" "^1.5.32"
     "@swc/helpers" "^0.5.1"
 
-"@fluentui/react-utilities@^9.18.10", "@fluentui/react-utilities@^9.18.20", "@fluentui/react-utilities@^9.18.7", "@fluentui/react-utilities@^9.22.0":
-  version "9.22.0"
-  resolved "https://registry.yarnpkg.com/@fluentui/react-utilities/-/react-utilities-9.22.0.tgz#ca3bd2f3671ab433cf33a70d1793f1967bb3f434"
-  integrity sha512-O4D51FUyn5670SjduzzN1usmwWAmFPQA00Gu6jJrbDXvOXTpOAO/ApkLpSW87HChKGrj8Y0gjFHtK8xpC3qOCg==
+"@fluentui/react-utilities@*", "@fluentui/react-utilities@^9.26.1":
+  version "9.26.1"
+  resolved "https://registry.yarnpkg.com/@fluentui/react-utilities/-/react-utilities-9.26.1.tgz#a1caad15939803013c89013e4d6c617dfdfaf9d4"
+  integrity sha512-TCJ7TAQh4Lf4uEdbbFARhq3MqAGoGAsVKNPf/y54NCOsKnKnTHyQUvhIKFGJGxPpiqbLxqKspPEQOVZNL9am1A==
   dependencies:
     "@fluentui/keyboard-keys" "^9.0.8"
-    "@fluentui/react-shared-contexts" "^9.24.0"
+    "@fluentui/react-shared-contexts" "^9.26.1"
     "@swc/helpers" "^0.5.1"
 
-"@fluentui/react-virtualizer@9.0.0-alpha.100":
-  version "9.0.0-alpha.100"
-  resolved "https://registry.yarnpkg.com/@fluentui/react-virtualizer/-/react-virtualizer-9.0.0-alpha.100.tgz#eed25f6e34a6100fb3b40941b636fe9e8a2d485e"
-  integrity sha512-e7u3SP2Smv5+9Adey+pOerGmHq2D6Nd0ek/iWbc/o0CKX5QMeHwbUlZAbVVsrX/vwIeeZ3+qJMt+UH3hHI+wdw==
+"@fluentui/react-virtualizer@9.0.0-alpha.109":
+  version "9.0.0-alpha.109"
+  resolved "https://registry.yarnpkg.com/@fluentui/react-virtualizer/-/react-virtualizer-9.0.0-alpha.109.tgz#34a5fb7b9fb6f59078044339d78f6ed77e2c6efa"
+  integrity sha512-pFnbPQ7VeXFQi2+dBVLscdBkhJ0ez7IIPjqaP1VTyJxqnkVyBoIvtX9Y6cL/eK+6aQ97fQ+ZOVZjnCHSsvoB/g==
   dependencies:
-    "@fluentui/react-jsx-runtime" "^9.1.2"
-    "@fluentui/react-shared-contexts" "^9.24.0"
-    "@fluentui/react-utilities" "^9.22.0"
-    "@griffel/react" "^1.5.22"
+    "@fluentui/react-jsx-runtime" "^9.3.5"
+    "@fluentui/react-shared-contexts" "^9.26.1"
+    "@fluentui/react-utilities" "^9.26.1"
+    "@griffel/react" "^1.5.32"
     "@swc/helpers" "^0.5.1"
 
-"@fluentui/tokens@1.0.0-alpha.21":
-  version "1.0.0-alpha.21"
-  resolved "https://registry.npmjs.org/@fluentui/tokens/-/tokens-1.0.0-alpha.21.tgz"
-  integrity sha512-xQ1T56sNgDFGl+kJdIwhz67mHng8vcwO7Dvx5Uja4t+NRULQBgMcJ4reUo4FGF3TjufHj08pP0/OnKQgnOaSVg==
+"@fluentui/tokens@1.0.0-alpha.23":
+  version "1.0.0-alpha.23"
+  resolved "https://registry.yarnpkg.com/@fluentui/tokens/-/tokens-1.0.0-alpha.23.tgz#4f846c1e4fcdb3ca80eb31802c4a366d5599b30e"
+  integrity sha512-uxrzF9Z+J10naP0pGS7zPmzSkspSS+3OJDmYIK3o1nkntQrgBXq3dBob4xSlTDm5aOQ0kw6EvB9wQgtlyy4eKQ==
   dependencies:
     "@swc/helpers" "^0.5.1"
 
-"@griffel/core@^1.16.0", "@griffel/core@^1.19.1":
+"@griffel/core@^1.16.0":
   version "1.19.1"
   resolved "https://registry.npmjs.org/@griffel/core/-/core-1.19.1.tgz"
   integrity sha512-ZItAAOm8YH1FW0ebzOxS3jwENqd+Dz4CGiPEdgkL4kr7D6mBpjjBbQC6VRXxnA+VqHeEQGy69Ll4M1peY8MX/g==
@@ -2462,12 +2462,24 @@
     stylis "^4.2.0"
     tslib "^2.1.0"
 
-"@griffel/react@^1.0.0", "@griffel/react@^1.5.14", "@griffel/react@^1.5.22":
-  version "1.5.29"
-  resolved "https://registry.npmjs.org/@griffel/react/-/react-1.5.29.tgz"
-  integrity sha512-xKenEIfV2PnLKVsM8yp2ZCUTknh2790937XlI88zDaO9TC8ylG10mZ3MrcgCdSecrVjKq9JKmm24tsODpkh4pw==
+"@griffel/core@^1.19.2":
+  version "1.19.2"
+  resolved "https://registry.yarnpkg.com/@griffel/core/-/core-1.19.2.tgz#994070585bb49795d882355fc0787eb9878db71c"
+  integrity sha512-WkB/QQkjy9dE4vrNYGhQvRRUHFkYVOuaznVOMNTDT4pS9aTJ9XPrMTXXlkpcwaf0D3vNKoerj4zAwnU2lBzbOg==
   dependencies:
-    "@griffel/core" "^1.19.1"
+    "@emotion/hash" "^0.9.0"
+    "@griffel/style-types" "^1.3.0"
+    csstype "^3.1.3"
+    rtl-css-js "^1.16.1"
+    stylis "^4.2.0"
+    tslib "^2.1.0"
+
+"@griffel/react@^1.0.0", "@griffel/react@^1.5.32":
+  version "1.5.32"
+  resolved "https://registry.yarnpkg.com/@griffel/react/-/react-1.5.32.tgz#cfe034476aa7fbd25507a83b74d85ca06082b03d"
+  integrity sha512-jN3SmSwAUcWFUQuQ9jlhqZ5ELtKY21foaUR0q1mJtiAeSErVgjkpKJyMLRYpvaFGWrDql0Uz23nXUogXbsS2wQ==
+  dependencies:
+    "@griffel/core" "^1.19.2"
     tslib "^2.1.0"
 
 "@griffel/style-types@^1.3.0":
@@ -2914,14 +2926,14 @@
     schema-utils "^4.2.0"
     source-map "^0.7.3"
 
-"@reduxjs/toolkit@^2.8.2":
-  version "2.8.2"
-  resolved "https://registry.yarnpkg.com/@reduxjs/toolkit/-/toolkit-2.8.2.tgz#f4e9f973c6fc930c1e0f3bf462cc95210c28f5f9"
-  integrity sha512-MYlOhQ0sLdw4ud48FoC5w0dH9VfWQjtCjreKwYTT3l+r427qYC5Y8PihNutepr8XrNaBUDQo9khWUwQxZaqt5A==
+"@reduxjs/toolkit@^2.11.2":
+  version "2.11.2"
+  resolved "https://registry.yarnpkg.com/@reduxjs/toolkit/-/toolkit-2.11.2.tgz#582225acea567329ca6848583e7dd72580d38e82"
+  integrity sha512-Kd6kAHTA6/nUpp8mySPqj3en3dm0tdMIgbttnQ1xFMVpufoj+ADi8pXLBsd4xzTRHQa7t/Jv8W5UnCuW4kuWMQ==
   dependencies:
     "@standard-schema/spec" "^1.0.0"
     "@standard-schema/utils" "^0.3.0"
-    immer "^10.0.3"
+    immer "^11.0.0"
     redux "^5.0.1"
     redux-thunk "^3.1.0"
     reselect "^5.1.0"
@@ -3381,10 +3393,10 @@
   resolved "https://registry.npmjs.org/@types/range-parser/-/range-parser-1.2.7.tgz"
   integrity sha512-hKormJbkJqzQGhziax5PItDUTMAM9uE2XXQmM37dyd4hVM+5aVl7oVxMVUiVQn2oCQFN/LKCZdvSM0pFRqbSmQ==
 
-"@types/react-dom@^19.1.6":
-  version "19.1.6"
-  resolved "https://registry.yarnpkg.com/@types/react-dom/-/react-dom-19.1.6.tgz#4af629da0e9f9c0f506fc4d1caa610399c595d64"
-  integrity sha512-4hOiT/dwO8Ko0gV1m/TJZYk3y0KBnY9vzDh7W+DH17b2HFSOGgdj33dhihPeuy3l0q23+4e+hoXHV6hCC4dCXw==
+"@types/react-dom@^19.2.3":
+  version "19.2.3"
+  resolved "https://registry.yarnpkg.com/@types/react-dom/-/react-dom-19.2.3.tgz#c1e305d15a52a3e508d54dca770d202cb63abf2c"
+  integrity sha512-jp2L/eY6fn+KgVVQAOqYItbF0VY/YApe5Mz2F0aykSO8gx31bYCZyvSeYxCHKvzHG5eZjc+zyaS5BrBWya2+kQ==
 
 "@types/react-router-dom@^5.3.3":
   version "5.3.3"
@@ -3403,20 +3415,20 @@
     "@types/history" "^4.7.11"
     "@types/react" "*"
 
-"@types/react-virtualized@^9.22.2":
-  version "9.22.2"
-  resolved "https://registry.npmjs.org/@types/react-virtualized/-/react-virtualized-9.22.2.tgz"
-  integrity sha512-0Eg/ME3OHYWGxs+/n4VelfYrhXssireZaa1Uqj5SEkTpSaBu5ctFGOCVxcOqpGXRiEdrk/7uho9tlZaryCIjHA==
+"@types/react-virtualized@^9.22.3":
+  version "9.22.3"
+  resolved "https://registry.yarnpkg.com/@types/react-virtualized/-/react-virtualized-9.22.3.tgz#5fd9b28229c5fcead489ed5f3de1cc81abcbc478"
+  integrity sha512-UKRWeBIrECaKhE4O//TSFhlgwntMwyiEIOA7WZoVkr52Jahv0dH6YIOorqc358N2V3oKFclsq5XxPmx2PiYB5A==
   dependencies:
     "@types/prop-types" "*"
     "@types/react" "*"
 
-"@types/react-window@^1.8.8":
-  version "1.8.8"
-  resolved "https://registry.npmjs.org/@types/react-window/-/react-window-1.8.8.tgz"
-  integrity sha512-8Ls660bHR1AUA2kuRvVG9D/4XpRC6wjAaPT9dil7Ckc76eP9TKWZwwmgfq8Q1LANX3QNDnoU4Zp48A3w+zK69Q==
+"@types/react-window@^2.0.0":
+  version "2.0.0"
+  resolved "https://registry.yarnpkg.com/@types/react-window/-/react-window-2.0.0.tgz#9fe45015d6f98ec98a069362518c855fcc1fa8d0"
+  integrity sha512-E8hMDtImEpMk1SjswSvqoSmYvk7GEtyVaTa/GJV++FdDNuMVVEzpAClyJ0nqeKYBrMkGiyH6M1+rPLM0Nu1exQ==
   dependencies:
-    "@types/react" "*"
+    react-window "*"
 
 "@types/react@*", "@types/react@^19.1.8":
   version "19.1.8"
@@ -3514,20 +3526,19 @@
   dependencies:
     "@types/yargs-parser" "*"
 
-"@typescript-eslint/eslint-plugin@8.35.1":
-  version "8.35.1"
-  resolved "https://registry.yarnpkg.com/@typescript-eslint/eslint-plugin/-/eslint-plugin-8.35.1.tgz#06b1129fe26d6532abd58fb2b3fe9810bd016935"
-  integrity sha512-9XNTlo7P7RJxbVeICaIIIEipqxLKguyh+3UbXuT2XQuFp6d8VOeDEGuz5IiX0dgZo8CiI6aOFLg4e8cF71SFVg==
+"@typescript-eslint/eslint-plugin@8.54.0":
+  version "8.54.0"
+  resolved "https://registry.yarnpkg.com/@typescript-eslint/eslint-plugin/-/eslint-plugin-8.54.0.tgz#d8899e5c2eccf5c4a20d01c036a193753748454d"
+  integrity sha512-hAAP5io/7csFStuOmR782YmTthKBJ9ND3WVL60hcOjvtGFb+HJxH4O5huAcmcZ9v9G8P+JETiZ/G1B8MALnWZQ==
   dependencies:
-    "@eslint-community/regexpp" "^4.10.0"
-    "@typescript-eslint/scope-manager" "8.35.1"
-    "@typescript-eslint/type-utils" "8.35.1"
-    "@typescript-eslint/utils" "8.35.1"
-    "@typescript-eslint/visitor-keys" "8.35.1"
-    graphemer "^1.4.0"
-    ignore "^7.0.0"
+    "@eslint-community/regexpp" "^4.12.2"
+    "@typescript-eslint/scope-manager" "8.54.0"
+    "@typescript-eslint/type-utils" "8.54.0"
+    "@typescript-eslint/utils" "8.54.0"
+    "@typescript-eslint/visitor-keys" "8.54.0"
+    ignore "^7.0.5"
     natural-compare "^1.4.0"
-    ts-api-utils "^2.1.0"
+    ts-api-utils "^2.4.0"
 
 "@typescript-eslint/eslint-plugin@^5.5.0":
   version "5.62.0"
@@ -3552,16 +3563,16 @@
   dependencies:
     "@typescript-eslint/utils" "5.62.0"
 
-"@typescript-eslint/parser@8.35.1":
-  version "8.35.1"
-  resolved "https://registry.yarnpkg.com/@typescript-eslint/parser/-/parser-8.35.1.tgz#787312e80f0f337d85f4c2a569411c469e852d44"
-  integrity sha512-3MyiDfrfLeK06bi/g9DqJxP5pV74LNv4rFTyvGDmT3x2p1yp1lOd+qYZfiRPIOf/oON+WRZR5wxxuF85qOar+w==
+"@typescript-eslint/parser@8.54.0":
+  version "8.54.0"
+  resolved "https://registry.yarnpkg.com/@typescript-eslint/parser/-/parser-8.54.0.tgz#3d01a6f54ed247deb9982621f70e7abf1810bd97"
+  integrity sha512-BtE0k6cjwjLZoZixN0t5AKP0kSzlGu7FctRXYuPAm//aaiZhmfq1JwdYpYr1brzEspYyFeF+8XF5j2VK6oalrA==
   dependencies:
-    "@typescript-eslint/scope-manager" "8.35.1"
-    "@typescript-eslint/types" "8.35.1"
-    "@typescript-eslint/typescript-estree" "8.35.1"
-    "@typescript-eslint/visitor-keys" "8.35.1"
-    debug "^4.3.4"
+    "@typescript-eslint/scope-manager" "8.54.0"
+    "@typescript-eslint/types" "8.54.0"
+    "@typescript-eslint/typescript-estree" "8.54.0"
+    "@typescript-eslint/visitor-keys" "8.54.0"
+    debug "^4.4.3"
 
 "@typescript-eslint/parser@^5.5.0":
   version "5.62.0"
@@ -3573,14 +3584,14 @@
     "@typescript-eslint/typescript-estree" "5.62.0"
     debug "^4.3.4"
 
-"@typescript-eslint/project-service@8.35.1":
-  version "8.35.1"
-  resolved "https://registry.yarnpkg.com/@typescript-eslint/project-service/-/project-service-8.35.1.tgz#815bb771f2f6c97780e44299434ece3c2e526127"
-  integrity sha512-VYxn/5LOpVxADAuP3NrnxxHYfzVtQzLKeldIhDhzC8UHaiQvYlXvKuVho1qLduFbJjjy5U5bkGwa3rUGUb1Q6Q==
+"@typescript-eslint/project-service@8.54.0":
+  version "8.54.0"
+  resolved "https://registry.yarnpkg.com/@typescript-eslint/project-service/-/project-service-8.54.0.tgz#f582aceb3d752544c8e1b11fea8d95d00cf9adc6"
+  integrity sha512-YPf+rvJ1s7MyiWM4uTRhE4DvBXrEV+d8oC3P9Y2eT7S+HBS0clybdMIPnhiATi9vZOYDc7OQ1L/i6ga6NFYK/g==
   dependencies:
-    "@typescript-eslint/tsconfig-utils" "^8.35.1"
-    "@typescript-eslint/types" "^8.35.1"
-    debug "^4.3.4"
+    "@typescript-eslint/tsconfig-utils" "^8.54.0"
+    "@typescript-eslint/types" "^8.54.0"
+    debug "^4.4.3"
 
 "@typescript-eslint/scope-manager@5.62.0":
   version "5.62.0"
@@ -3590,18 +3601,18 @@
     "@typescript-eslint/types" "5.62.0"
     "@typescript-eslint/visitor-keys" "5.62.0"
 
-"@typescript-eslint/scope-manager@8.35.1":
-  version "8.35.1"
-  resolved "https://registry.yarnpkg.com/@typescript-eslint/scope-manager/-/scope-manager-8.35.1.tgz#b19f9be65c8d1059e88a323a1a6567dbfe0a1a4e"
-  integrity sha512-s/Bpd4i7ht2934nG+UoSPlYXd08KYz3bmjLEb7Ye1UVob0d1ENiT3lY8bsCmik4RqfSbPw9xJJHbugpPpP5JUg==
+"@typescript-eslint/scope-manager@8.54.0":
+  version "8.54.0"
+  resolved "https://registry.yarnpkg.com/@typescript-eslint/scope-manager/-/scope-manager-8.54.0.tgz#307dc8cbd80157e2772c2d36216857415a71ab33"
+  integrity sha512-27rYVQku26j/PbHYcVfRPonmOlVI6gihHtXFbTdB5sb6qA0wdAQAbyXFVarQ5t4HRojIz64IV90YtsjQSSGlQg==
   dependencies:
-    "@typescript-eslint/types" "8.35.1"
-    "@typescript-eslint/visitor-keys" "8.35.1"
+    "@typescript-eslint/types" "8.54.0"
+    "@typescript-eslint/visitor-keys" "8.54.0"
 
-"@typescript-eslint/tsconfig-utils@8.35.1", "@typescript-eslint/tsconfig-utils@^8.35.1":
-  version "8.35.1"
-  resolved "https://registry.yarnpkg.com/@typescript-eslint/tsconfig-utils/-/tsconfig-utils-8.35.1.tgz#c2db8714c181cc0700216c1a2e3cf55719c58006"
-  integrity sha512-K5/U9VmT9dTHoNowWZpz+/TObS3xqC5h0xAIjXPw+MNcKV9qg6eSatEnmeAwkjHijhACH0/N7bkhKvbt1+DXWQ==
+"@typescript-eslint/tsconfig-utils@8.54.0", "@typescript-eslint/tsconfig-utils@^8.54.0":
+  version "8.54.0"
+  resolved "https://registry.yarnpkg.com/@typescript-eslint/tsconfig-utils/-/tsconfig-utils-8.54.0.tgz#71dd7ba1674bd48b172fc4c85b2f734b0eae3dbc"
+  integrity sha512-dRgOyT2hPk/JwxNMZDsIXDgyl9axdJI3ogZ2XWhBPsnZUv+hPesa5iuhdYt2gzwA9t8RE5ytOJ6xB0moV0Ujvw==
 
 "@typescript-eslint/type-utils@5.62.0":
   version "5.62.0"
@@ -3613,25 +3624,26 @@
     debug "^4.3.4"
     tsutils "^3.21.0"
 
-"@typescript-eslint/type-utils@8.35.1":
-  version "8.35.1"
-  resolved "https://registry.yarnpkg.com/@typescript-eslint/type-utils/-/type-utils-8.35.1.tgz#4f9a07d6efa0e617a67e1890d28117e68ce154bd"
-  integrity sha512-HOrUBlfVRz5W2LIKpXzZoy6VTZzMu2n8q9C2V/cFngIC5U1nStJgv0tMV4sZPzdf4wQm9/ToWUFPMN9Vq9VJQQ==
+"@typescript-eslint/type-utils@8.54.0":
+  version "8.54.0"
+  resolved "https://registry.yarnpkg.com/@typescript-eslint/type-utils/-/type-utils-8.54.0.tgz#64965317dd4118346c2fa5ee94492892200e9fb9"
+  integrity sha512-hiLguxJWHjjwL6xMBwD903ciAwd7DmK30Y9Axs/etOkftC3ZNN9K44IuRD/EB08amu+Zw6W37x9RecLkOo3pMA==
   dependencies:
-    "@typescript-eslint/typescript-estree" "8.35.1"
-    "@typescript-eslint/utils" "8.35.1"
-    debug "^4.3.4"
-    ts-api-utils "^2.1.0"
+    "@typescript-eslint/types" "8.54.0"
+    "@typescript-eslint/typescript-estree" "8.54.0"
+    "@typescript-eslint/utils" "8.54.0"
+    debug "^4.4.3"
+    ts-api-utils "^2.4.0"
 
 "@typescript-eslint/types@5.62.0":
   version "5.62.0"
   resolved "https://registry.npmjs.org/@typescript-eslint/types/-/types-5.62.0.tgz"
   integrity sha512-87NVngcbVXUahrRTqIK27gD2t5Cu1yuCXxbLcFtCzZGlfyVWWh8mLHkoxzjsB6DDNnvdL+fW8MiwPEJyGJQDgQ==
 
-"@typescript-eslint/types@8.35.1", "@typescript-eslint/types@^8.35.1":
-  version "8.35.1"
-  resolved "https://registry.yarnpkg.com/@typescript-eslint/types/-/types-8.35.1.tgz#4344dcf934495bbf25a9f83a06dd9fe2acf15780"
-  integrity sha512-q/O04vVnKHfrrhNAscndAn1tuQhIkwqnaW+eu5waD5IPts2eX1dgJxgqcPx5BX109/qAz7IG6VrEPTOYKCNfRQ==
+"@typescript-eslint/types@8.54.0", "@typescript-eslint/types@^8.54.0":
+  version "8.54.0"
+  resolved "https://registry.yarnpkg.com/@typescript-eslint/types/-/types-8.54.0.tgz#c12d41f67a2e15a8a96fbc5f2d07b17331130889"
+  integrity sha512-PDUI9R1BVjqu7AUDsRBbKMtwmjWcn4J3le+5LpcFgWULN3LvHC5rkc9gCVxbrsrGmO1jfPybN5s6h4Jy+OnkAA==
 
 "@typescript-eslint/typescript-estree@5.62.0":
   version "5.62.0"
@@ -3646,21 +3658,20 @@
     semver "^7.3.7"
     tsutils "^3.21.0"
 
-"@typescript-eslint/typescript-estree@8.35.1":
-  version "8.35.1"
-  resolved "https://registry.yarnpkg.com/@typescript-eslint/typescript-estree/-/typescript-estree-8.35.1.tgz#b80e85fcb6bfbcbacb3224b1367f6ca3f03e6183"
-  integrity sha512-Vvpuvj4tBxIka7cPs6Y1uvM7gJgdF5Uu9F+mBJBPY4MhvjrjWGK4H0lVgLJd/8PWZ23FTqsaJaLEkBCFUk8Y9g==
+"@typescript-eslint/typescript-estree@8.54.0":
+  version "8.54.0"
+  resolved "https://registry.yarnpkg.com/@typescript-eslint/typescript-estree/-/typescript-estree-8.54.0.tgz#3c7716905b2b811fadbd2114804047d1bfc86527"
+  integrity sha512-BUwcskRaPvTk6fzVWgDPdUndLjB87KYDrN5EYGetnktoeAvPtO4ONHlAZDnj5VFnUANg0Sjm7j4usBlnoVMHwA==
   dependencies:
-    "@typescript-eslint/project-service" "8.35.1"
-    "@typescript-eslint/tsconfig-utils" "8.35.1"
-    "@typescript-eslint/types" "8.35.1"
-    "@typescript-eslint/visitor-keys" "8.35.1"
-    debug "^4.3.4"
-    fast-glob "^3.3.2"
-    is-glob "^4.0.3"
-    minimatch "^9.0.4"
-    semver "^7.6.0"
-    ts-api-utils "^2.1.0"
+    "@typescript-eslint/project-service" "8.54.0"
+    "@typescript-eslint/tsconfig-utils" "8.54.0"
+    "@typescript-eslint/types" "8.54.0"
+    "@typescript-eslint/visitor-keys" "8.54.0"
+    debug "^4.4.3"
+    minimatch "^9.0.5"
+    semver "^7.7.3"
+    tinyglobby "^0.2.15"
+    ts-api-utils "^2.4.0"
 
 "@typescript-eslint/utils@5.62.0", "@typescript-eslint/utils@^5.58.0":
   version "5.62.0"
@@ -3676,15 +3687,15 @@
     eslint-scope "^5.1.1"
     semver "^7.3.7"
 
-"@typescript-eslint/utils@8.35.1":
-  version "8.35.1"
-  resolved "https://registry.yarnpkg.com/@typescript-eslint/utils/-/utils-8.35.1.tgz#a9a0ceeb81c9d132f3f75537ad2ca7f6ca266523"
-  integrity sha512-lhnwatFmOFcazAsUm3ZnZFpXSxiwoa1Lj50HphnDe1Et01NF4+hrdXONSUHIcbVu2eFb1bAf+5yjXkGVkXBKAQ==
+"@typescript-eslint/utils@8.54.0":
+  version "8.54.0"
+  resolved "https://registry.yarnpkg.com/@typescript-eslint/utils/-/utils-8.54.0.tgz#c79a4bcbeebb4f571278c0183ed1cb601d84c6c8"
+  integrity sha512-9Cnda8GS57AQakvRyG0PTejJNlA2xhvyNtEVIMlDWOOeEyBkYWhGPnfrIAnqxLMTSTo6q8g12XVjjev5l1NvMA==
   dependencies:
-    "@eslint-community/eslint-utils" "^4.7.0"
-    "@typescript-eslint/scope-manager" "8.35.1"
-    "@typescript-eslint/types" "8.35.1"
-    "@typescript-eslint/typescript-estree" "8.35.1"
+    "@eslint-community/eslint-utils" "^4.9.1"
+    "@typescript-eslint/scope-manager" "8.54.0"
+    "@typescript-eslint/types" "8.54.0"
+    "@typescript-eslint/typescript-estree" "8.54.0"
 
 "@typescript-eslint/visitor-keys@5.62.0":
   version "5.62.0"
@@ -3694,12 +3705,12 @@
     "@typescript-eslint/types" "5.62.0"
     eslint-visitor-keys "^3.3.0"
 
-"@typescript-eslint/visitor-keys@8.35.1":
-  version "8.35.1"
-  resolved "https://registry.yarnpkg.com/@typescript-eslint/visitor-keys/-/visitor-keys-8.35.1.tgz#aac78ab2265dd11927bc6af3f9c5a021bbc1670a"
-  integrity sha512-VRwixir4zBWCSTP/ljEo091lbpypz57PoeAQ9imjG+vbeof9LplljsL1mos4ccG6H9IjfrVGM359RozUnuFhpw==
+"@typescript-eslint/visitor-keys@8.54.0":
+  version "8.54.0"
+  resolved "https://registry.yarnpkg.com/@typescript-eslint/visitor-keys/-/visitor-keys-8.54.0.tgz#0e4b50124b210b8600b245dd66cbad52deb15590"
+  integrity sha512-VFlhGSl4opC0bprJiItPQ1RfUhGDIBokcPwaFH4yiBCaNPeld/9VeXbiPO1cLyorQi1G1vL+ecBk1x8o1axORA==
   dependencies:
-    "@typescript-eslint/types" "8.35.1"
+    "@typescript-eslint/types" "8.54.0"
     eslint-visitor-keys "^4.2.1"
 
 "@ungap/structured-clone@^1.2.0":
@@ -4194,13 +4205,13 @@ axe-core@^4.10.0:
   resolved "https://registry.npmjs.org/axe-core/-/axe-core-4.10.2.tgz"
   integrity sha512-RE3mdQ7P3FRSe7eqCWoeQ/Z9QXrtniSjp1wUjt5nRC3WIpz5rSCve6o3fsZ2aCpJtrZjSZgjwXAoTO5k4tEI0w==
 
-axios@^1.1.3, axios@^1.10.0:
-  version "1.10.0"
-  resolved "https://registry.yarnpkg.com/axios/-/axios-1.10.0.tgz#af320aee8632eaf2a400b6a1979fa75856f38d54"
-  integrity sha512-/1xYAC4MP/HEG+3duIhFr4ZQXR4sQXOIe+o6sdqzeykGLx6Upp/1p8MHqhINOvGeP7xyNHe7tsiJByc4SSVUxw==
+axios@^1.1.3, axios@^1.13.4:
+  version "1.13.4"
+  resolved "https://registry.yarnpkg.com/axios/-/axios-1.13.4.tgz#15d109a4817fb82f73aea910d41a2c85606076bc"
+  integrity sha512-1wVkUaAO6WyaYtCkcYCOx12ZgpGf9Zif+qXa4n+oYzK558YryKqiL6UWwd5DqiH3VRW0GYhTZQ/vlgJrCoNQlg==
   dependencies:
     follow-redirects "^1.15.6"
-    form-data "^4.0.0"
+    form-data "^4.0.4"
     proxy-from-env "^1.1.0"
 
 axobject-query@^4.1.0:
@@ -4788,30 +4799,30 @@ content-type@~1.0.4, content-type@~1.0.5:
 "contentprocessor_web@file:.":
   version "0.1.0"
   dependencies:
-    "@azure/msal-browser" "^4.13.2"
-    "@azure/msal-react" "^3.0.13"
-    "@fluentui/react-components" "^9.66.5"
+    "@azure/msal-browser" "^5.1.0"
+    "@azure/msal-react" "^5.0.3"
+    "@fluentui/react-components" "^9.72.11"
     "@fluentui/react-icons" latest
-    "@reduxjs/toolkit" "^2.8.2"
-    axios "^1.10.0"
+    "@reduxjs/toolkit" "^2.11.2"
+    axios "^1.13.4"
     babel-preset-react-app "^10.1.0"
     contentprocessor_web "file:."
     cra-template-typescript "1.3.0"
-    json-edit-react "^1.27.2"
+    json-edit-react "^1.29.0"
     nth-check "2.1.1"
     postcss "8.5.6"
     prismjs "^1.30.0"
     react "^19.1.0"
-    react-dom "^19.1.0"
-    react-dropzone "^14.3.8"
-    react-medium-image-zoom "^5.2.14"
+    react-dom "^19.2.4"
+    react-dropzone "^14.4.0"
+    react-medium-image-zoom "^5.4.0"
     react-redux "^9.1.2"
-    react-router-dom "^7.6.3"
+    react-router-dom "^7.13.0"
     react-scripts "5.0.1"
     react-toastify "^11.0.5"
     react-virtualized "^9.22.6"
-    react-virtualized-auto-sizer "^1.0.25"
-    react-window "^1.8.11"
+    react-virtualized-auto-sizer "^2.0.2"
+    react-window "^2.2.6"
 
 convert-source-map@^1.4.0, convert-source-map@^1.6.0, convert-source-map@^1.7.0:
   version "1.9.0"
@@ -5160,6 +5171,13 @@ debug@^3.2.7:
   dependencies:
     ms "^2.1.1"
 
+debug@^4.4.3:
+  version "4.4.3"
+  resolved "https://registry.yarnpkg.com/debug/-/debug-4.4.3.tgz#c6ae432d9bd9662582fce08709b038c58e9e3d6a"
+  integrity sha512-RGwwWnwQvkVfavKVt22FGLw+xYSdzARwm0ru6DhTVA3umU5hZc28V3kO4stgYryrTlLpuvgI9GiijltAjNbcqA==
+  dependencies:
+    ms "^2.1.3"
+
 decimal.js@^10.2.1:
   version "10.5.0"
   resolved "https://registry.npmjs.org/decimal.js/-/decimal.js-10.5.0.tgz"
@@ -5303,7 +5321,7 @@ dom-converter@^0.2.0:
   dependencies:
     utila "~0.4"
 
-dom-helpers@^5.0.1, dom-helpers@^5.1.3:
+dom-helpers@^5.1.3:
   version "5.2.1"
   resolved "https://registry.npmjs.org/dom-helpers/-/dom-helpers-5.2.1.tgz"
   integrity sha512-nRCa7CK3VTrM2NmGkIy4cbK7IZlgBE/PYMn55rrXefr5xXDP0LdtfPnblFDoVdcAfslJ7or6iqAUnx0CCGIWQA==
@@ -6091,6 +6109,11 @@ fb-watchman@^2.0.0:
   dependencies:
     bser "2.1.1"
 
+fdir@^6.5.0:
+  version "6.5.0"
+  resolved "https://registry.yarnpkg.com/fdir/-/fdir-6.5.0.tgz#ed2ab967a331ade62f18d077dae192684d50d350"
+  integrity sha512-tIbYtZbucOs0BRGqPJkshJUYdL+SDH7dVM8gjy+ERp3WAUjLEFJE+02kanyHtwjWOnwrKYBiwAmM0p4kLJAnXg==
+
 file-entry-cache@^6.0.1:
   version "6.0.1"
   resolved "https://registry.npmjs.org/file-entry-cache/-/file-entry-cache-6.0.1.tgz"
@@ -6253,14 +6276,15 @@ form-data@^3.0.0:
     combined-stream "^1.0.8"
     mime-types "^2.1.12"
 
-form-data@^4.0.0:
-  version "4.0.2"
-  resolved "https://registry.yarnpkg.com/form-data/-/form-data-4.0.2.tgz#35cabbdd30c3ce73deb2c42d3c8d3ed9ca51794c"
-  integrity sha512-hGfm/slu0ZabnNt4oaRZ6uREyfCj6P4fT/n6A1rGV+Z0VdGXjfOhVUpkn6qVQONHGIFwmveGXyDs75+nr6FM8w==
+form-data@^4.0.4:
+  version "4.0.5"
+  resolved "https://registry.yarnpkg.com/form-data/-/form-data-4.0.5.tgz#b49e48858045ff4cbf6b03e1805cebcad3679053"
+  integrity sha512-8RipRLol37bNs2bhoV67fiTEvdTrbMUYcFTiy3+wuuOnUog2QBHCZWXDRijWQfAkhBj2Uf5UnVaiWwA5vdd82w==
   dependencies:
     asynckit "^0.4.0"
     combined-stream "^1.0.8"
     es-set-tostringtag "^2.1.0"
+    hasown "^2.0.2"
     mime-types "^2.1.12"
 
 forwarded@0.2.0:
@@ -6485,10 +6509,10 @@ globals@^13.19.0:
   dependencies:
     type-fest "^0.20.2"
 
-globals@^16.2.0:
-  version "16.2.0"
-  resolved "https://registry.yarnpkg.com/globals/-/globals-16.2.0.tgz#19efcd1ddde2bd5efce128e5c2e441df1abc6f7c"
-  integrity sha512-O+7l9tPdHCU320IigZZPj5zmRCFG9xHmx9cU8FqU2Rp+JN714seHV+2S9+JslCpY4gJwU2vOGox0wzgae/MCEg==
+globals@^17.3.0:
+  version "17.3.0"
+  resolved "https://registry.yarnpkg.com/globals/-/globals-17.3.0.tgz#8b96544c2fa91afada02747cc9731c002a96f3b9"
+  integrity sha512-yMqGUQVVCkD4tqjOJf3TnrvaaHDMYp4VlUSObbkIiuCPe/ofdMBFIAcBbCSRFWOnos6qRiTVStDwqPLUclaxIw==
 
 globalthis@^1.0.4:
   version "1.0.4"
@@ -6789,15 +6813,15 @@ ignore@^5.2.0:
   resolved "https://registry.npmjs.org/ignore/-/ignore-5.3.2.tgz"
   integrity sha512-hsBTNUqQTDwkWtcdYI2i06Y/nUBEsNEDJKjWdigLvegy8kDuJAS8uRlpkkcQpyEXL0Z/pjDy5HBmMjRCJ2gq+g==
 
-ignore@^7.0.0:
+ignore@^7.0.5:
   version "7.0.5"
   resolved "https://registry.yarnpkg.com/ignore/-/ignore-7.0.5.tgz#4cb5f6cd7d4c7ab0365738c7aea888baa6d7efd9"
   integrity sha512-Hs59xBNfUIunMFgWAbGX5cq6893IbWg4KnrjbYwX3tx0ztorVgTDA6B2sxf8ejHJ4wz8BqGUMYlnzNBer5NvGg==
 
-immer@^10.0.3:
-  version "10.1.1"
-  resolved "https://registry.yarnpkg.com/immer/-/immer-10.1.1.tgz#206f344ea372d8ea176891545ee53ccc062db7bc"
-  integrity sha512-s2MPrmjovJcoMaHtx6K11Ra7oD05NT97w1IC5zpMkT6Atjr7H8LjaDd81iIxUYpMKSRRNMJE703M1Fhr/TctHw==
+immer@^11.0.0:
+  version "11.1.3"
+  resolved "https://registry.yarnpkg.com/immer/-/immer-11.1.3.tgz#78681e1deb6cec39753acf04eb16d7576c04f4d6"
+  integrity sha512-6jQTc5z0KJFtr1UgFpIL3N9XSC3saRaI9PwWtzM2pSqkNGtiNkYY2OSwkOGDK2XcTRcLb1pi/aNkKZz0nxVH4Q==
 
 immer@^9.0.7:
   version "9.0.21"
@@ -7771,10 +7795,10 @@ json-buffer@3.0.1:
   resolved "https://registry.npmjs.org/json-buffer/-/json-buffer-3.0.1.tgz"
   integrity sha512-4bV5BfR2mqfQTJm+V5tPPdf+ZpuhiIvTuAB5g8kcrXOZpTT/QwwVRWBywX1ozr6lEuPdbHxwaJlm9G6mI2sfSQ==
 
-json-edit-react@^1.27.2:
-  version "1.27.2"
-  resolved "https://registry.yarnpkg.com/json-edit-react/-/json-edit-react-1.27.2.tgz#3851e931eb61e4f90fbf771f01f40f9cf32236c8"
-  integrity sha512-UOtgBY65LAyoYdMxGhaAwjRmDAu9BRxeD8OFrul8iz2fZmQC46CjLkByPzB+egizztWvMvXzFY5+Ss9ejRDWUw==
+json-edit-react@^1.29.0:
+  version "1.29.0"
+  resolved "https://registry.yarnpkg.com/json-edit-react/-/json-edit-react-1.29.0.tgz#4e9d7ef56477a02bab44bd5b1a5323f4480c24cd"
+  integrity sha512-qxho/m0w6GCaKLic6XsZgmCrKKwluMvoy92teRBRus1PRHJQiP4pkFQJ90lmrno1KNgSePYIG0mcscS0GjdH3A==
   dependencies:
     object-property-assigner "^1.3.5"
     object-property-extractor "^1.0.13"
@@ -8089,11 +8113,6 @@ memfs@^3.1.2, memfs@^3.4.3:
   dependencies:
     fs-monkey "^1.0.4"
 
-"memoize-one@>=3.1.1 <6":
-  version "5.2.1"
-  resolved "https://registry.npmjs.org/memoize-one/-/memoize-one-5.2.1.tgz"
-  integrity sha512-zYiwtZUcYyXKo/np96AGZAckk+FWWsUdJ3cHGGmld7+AhvcWmQyGCYUh1hc4Q/pkOhb65dQR/pqCyK0cOaHz4Q==
-
 merge-descriptors@1.0.3:
   version "1.0.3"
   resolved "https://registry.npmjs.org/merge-descriptors/-/merge-descriptors-1.0.3.tgz"
@@ -8176,7 +8195,7 @@ minimatch@^5.0.1:
   dependencies:
     brace-expansion "^2.0.1"
 
-minimatch@^9.0.4:
+minimatch@^9.0.4, minimatch@^9.0.5:
   version "9.0.5"
   resolved "https://registry.npmjs.org/minimatch/-/minimatch-9.0.5.tgz"
   integrity sha512-G6T0ZX48xgozx7587koeX9Ys2NYy6Gmv//P89sEte9V9whIapMNF4idKxnW2QtCcLiTWlb/wfCabAtAFWhhBow==
@@ -8643,6 +8662,11 @@ picomatch@^2.0.4, picomatch@^2.2.1, picomatch@^2.2.2, picomatch@^2.2.3, picomatc
   version "2.3.1"
   resolved "https://registry.npmjs.org/picomatch/-/picomatch-2.3.1.tgz"
   integrity sha512-JU3teHTNjmE2VCGFzuY8EXzCDVwEqB2a8fsIvwaStHhAWJEeVd1o1QD80CU6+ZdEXXSLbSsuLwJjkCBWqRQUVA==
+
+picomatch@^4.0.3:
+  version "4.0.3"
+  resolved "https://registry.yarnpkg.com/picomatch/-/picomatch-4.0.3.tgz#796c76136d1eead715db1e7bad785dedd695a042"
+  integrity sha512-5gTmgEY/sqK6gFXLIsQNH19lWb4ebPDLA4SdLP7dsWkIXHWlG66oPuVvXSGFPppYZz8ZDZq0dYYrbHfBCVUb1Q==
 
 pify@^2.3.0:
   version "2.3.0"
@@ -9292,7 +9316,7 @@ prompts@^2.0.1, prompts@^2.4.2:
     kleur "^3.0.3"
     sisteransi "^1.0.5"
 
-prop-types@^15.6.2, prop-types@^15.7.2, prop-types@^15.8.1:
+prop-types@^15.7.2, prop-types@^15.8.1:
   version "15.8.1"
   resolved "https://registry.npmjs.org/prop-types/-/prop-types-15.8.1.tgz"
   integrity sha512-oj87CgZICdulUohogVAR7AjlC0327U4el4L6eAvOqCeudMDVU0NThNaV+b9Df4dXgSP1gXMTnPdhfe/2qDH5cg==
@@ -9434,17 +9458,17 @@ react-dev-utils@^12.0.1:
     strip-ansi "^6.0.1"
     text-table "^0.2.0"
 
-react-dom@^19.1.0:
-  version "19.1.0"
-  resolved "https://registry.yarnpkg.com/react-dom/-/react-dom-19.1.0.tgz#133558deca37fa1d682708df8904b25186793623"
-  integrity sha512-Xs1hdnE+DyKgeHJeJznQmYMIBG3TKIHJJT95Q58nHLSrElKlGQqDTR2HQ9fx5CN/Gk6Vh/kupBTDLU11/nDk/g==
+react-dom@^19.2.4:
+  version "19.2.4"
+  resolved "https://registry.yarnpkg.com/react-dom/-/react-dom-19.2.4.tgz#6fac6bd96f7db477d966c7ec17c1a2b1ad8e6591"
+  integrity sha512-AXJdLo8kgMbimY95O2aKQqsz2iWi9jMgKJhRBAxECE4IFxfcazB2LmzloIoibJI3C12IlY20+KFaLv+71bUJeQ==
   dependencies:
-    scheduler "^0.26.0"
+    scheduler "^0.27.0"
 
-react-dropzone@^14.3.8:
-  version "14.3.8"
-  resolved "https://registry.yarnpkg.com/react-dropzone/-/react-dropzone-14.3.8.tgz#a7eab118f8a452fe3f8b162d64454e81ba830582"
-  integrity sha512-sBgODnq+lcA4P296DY4wacOZz3JFpD99fp+hb//iBO2HHnyeZU3FwWyXJ6salNpqQdsZrgMrotuko/BdJMV8Ug==
+react-dropzone@^14.4.0:
+  version "14.4.0"
+  resolved "https://registry.yarnpkg.com/react-dropzone/-/react-dropzone-14.4.0.tgz#87c30b830fa5f78193065412b65feffa9619f7b8"
+  integrity sha512-8VvsHqg9WGAr+wAnP0oVErK5HOwAoTOzRsxLPzbBXrtXtFfukkxMyuvdI/lJ+5OxtsrzmvWE5Eoo3Y4hMsaxpA==
   dependencies:
     attr-accept "^2.2.4"
     file-selector "^2.1.0"
@@ -9483,10 +9507,10 @@ react-lifecycles-compat@^3.0.4:
   resolved "https://registry.npmjs.org/react-lifecycles-compat/-/react-lifecycles-compat-3.0.4.tgz"
   integrity sha512-fBASbA6LnOU9dOU2eW7aQ8xmYBSXUIWr+UmF9b1efZBazGNO+rcXT/icdKnYm2pTwcRylVUYwW7H1PHfLekVzA==
 
-react-medium-image-zoom@^5.2.14:
-  version "5.2.14"
-  resolved "https://registry.yarnpkg.com/react-medium-image-zoom/-/react-medium-image-zoom-5.2.14.tgz#87032d079fce4a21a17770d6709f739872580906"
-  integrity sha512-nfTVYcAUnBzXQpPDcZL+cG/e6UceYUIG+zDcnemL7jtAqbJjVVkA85RgneGtJeni12dTyiRPZVM6Szkmwd/o8w==
+react-medium-image-zoom@^5.4.0:
+  version "5.4.0"
+  resolved "https://registry.yarnpkg.com/react-medium-image-zoom/-/react-medium-image-zoom-5.4.0.tgz#b89c74a4f631289e8a7a21af26614c58fff0ea81"
+  integrity sha512-BsE+EnFVQzFIlyuuQrZ9iTwyKpKkqdFZV1ImEQN573QPqGrIUuNni7aF+sZwDcxlsuOMayCr6oO/PZR/yJnbRg==
 
 react-redux@^9.1.2:
   version "9.2.0"
@@ -9501,17 +9525,17 @@ react-refresh@^0.11.0:
   resolved "https://registry.npmjs.org/react-refresh/-/react-refresh-0.11.0.tgz"
   integrity sha512-F27qZr8uUqwhWZboondsPx8tnC3Ct3SxZA3V5WyEvujRyyNv0VYPhoBg1gZ8/MV5tubQp76Trw8lTv9hzRBa+A==
 
-react-router-dom@^7.6.3:
-  version "7.6.3"
-  resolved "https://registry.yarnpkg.com/react-router-dom/-/react-router-dom-7.6.3.tgz#45686e71bb958cf80dd93ca3abf4111feb4edd35"
-  integrity sha512-DiWJm9qdUAmiJrVWaeJdu4TKu13+iB/8IEi0EW/XgaHCjW/vWGrwzup0GVvaMteuZjKnh5bEvJP/K0MDnzawHw==
+react-router-dom@^7.13.0:
+  version "7.13.0"
+  resolved "https://registry.yarnpkg.com/react-router-dom/-/react-router-dom-7.13.0.tgz#8b5f7204fadca680f0e94f207c163f0dcd1cfdf5"
+  integrity sha512-5CO/l5Yahi2SKC6rGZ+HDEjpjkGaG/ncEP7eWFTvFxbHP8yeeI0PxTDjimtpXYlR3b3i9/WIL4VJttPrESIf2g==
   dependencies:
-    react-router "7.6.3"
+    react-router "7.13.0"
 
-react-router@7.6.3:
-  version "7.6.3"
-  resolved "https://registry.yarnpkg.com/react-router/-/react-router-7.6.3.tgz#7a4ea5b479b66d2c49a8f000812b2319b4d0a6da"
-  integrity sha512-zf45LZp5skDC6I3jDLXQUu0u26jtuP4lEGbc7BbdyxenBN1vJSTA18czM2D+h5qyMBuMrD+9uB+mU37HIoKGRA==
+react-router@7.13.0:
+  version "7.13.0"
+  resolved "https://registry.yarnpkg.com/react-router/-/react-router-7.13.0.tgz#de9484aee764f4f65b93275836ff5944d7f5bd3b"
+  integrity sha512-PZgus8ETambRT17BUm/LL8lX3Of+oiLaPuVTRH3l1eLvSPpKO3AvhAEb5N7ihAFZQrYDqkvvWfFh9p0z9VsjLw==
   dependencies:
     cookie "^1.0.1"
     set-cookie-parser "^2.6.0"
@@ -9588,20 +9612,10 @@ react-toastify@^11.0.5:
   dependencies:
     clsx "^2.1.1"
 
-react-transition-group@^4.4.1:
-  version "4.4.5"
-  resolved "https://registry.yarnpkg.com/react-transition-group/-/react-transition-group-4.4.5.tgz#e53d4e3f3344da8521489fbef8f2581d42becdd1"
-  integrity sha512-pZcd1MCJoiKiBR2NRxeCRg13uCXbydPnmB4EOeRrY7480qNWO8IIgQG6zlDkm6uRMsURXPuKq0GWtiM59a5Q6g==
-  dependencies:
-    "@babel/runtime" "^7.5.5"
-    dom-helpers "^5.0.1"
-    loose-envify "^1.4.0"
-    prop-types "^15.6.2"
-
-react-virtualized-auto-sizer@^1.0.25:
-  version "1.0.25"
-  resolved "https://registry.npmjs.org/react-virtualized-auto-sizer/-/react-virtualized-auto-sizer-1.0.25.tgz"
-  integrity sha512-YHsksEGDfsHbHuaBVDYwJmcktblcHGafz4ZVuYPQYuSHMUGjpwmUCrAOcvMSGMwwk1eFWj1M/1GwYpNPuyhaBg==
+react-virtualized-auto-sizer@^2.0.2:
+  version "2.0.2"
+  resolved "https://registry.yarnpkg.com/react-virtualized-auto-sizer/-/react-virtualized-auto-sizer-2.0.2.tgz#8c5bb42ec67c3277d5cc36504130f5687b334922"
+  integrity sha512-FvnVDed3nn7Xt2m2ioo+O1VBpP1uMIl8ygtpkzfhYoRb1e06on6hp2DEBg9AquCXqtP1bhgVT4lS+xpBwrXq7Q==
 
 react-virtualized@^9.22.6:
   version "9.22.6"
@@ -9615,13 +9629,10 @@ react-virtualized@^9.22.6:
     prop-types "^15.7.2"
     react-lifecycles-compat "^3.0.4"
 
-react-window@^1.8.11:
-  version "1.8.11"
-  resolved "https://registry.npmjs.org/react-window/-/react-window-1.8.11.tgz"
-  integrity sha512-+SRbUVT2scadgFSWx+R1P754xHPEqvcfSfVX10QYg6POOz+WNgkN48pS+BtZNIMGiL1HYrSEiCkwsMS15QogEQ==
-  dependencies:
-    "@babel/runtime" "^7.0.0"
-    memoize-one ">=3.1.1 <6"
+react-window@*, react-window@^2.2.6:
+  version "2.2.6"
+  resolved "https://registry.yarnpkg.com/react-window/-/react-window-2.2.6.tgz#00ca174346b5146d3c33a752d888181250c71d9f"
+  integrity sha512-v89O08xRdpCaEuf380B39D1C/0KgUDZA59xft6SVAjzjz/xQxSyXrgDWHymIsYI6TMrqE8WO+G0/PB9AGE8VNA==
 
 react@^19.1.0:
   version "19.1.0"
@@ -9956,17 +9967,17 @@ sass-loader@^12.3.0:
     klona "^2.0.4"
     neo-async "^2.6.2"
 
-sass-loader@^16.0.5:
-  version "16.0.5"
-  resolved "https://registry.npmjs.org/sass-loader/-/sass-loader-16.0.5.tgz"
-  integrity sha512-oL+CMBXrj6BZ/zOq4os+UECPL+bWqt6OAC6DWS8Ln8GZRcMDjlJ4JC3FBDuHJdYaFWIdKNIBYmtZtK2MaMkNIw==
+sass-loader@^16.0.6:
+  version "16.0.6"
+  resolved "https://registry.yarnpkg.com/sass-loader/-/sass-loader-16.0.6.tgz#913b05607d06c386bc37870494e1e3a3e091fd3b"
+  integrity sha512-sglGzId5gmlfxNs4gK2U3h7HlVRfx278YK6Ono5lwzuvi1jxig80YiuHkaDBVsYIKFhx8wN7XSCI0M2IDS/3qA==
   dependencies:
     neo-async "^2.6.2"
 
-sass@^1.89.2:
-  version "1.89.2"
-  resolved "https://registry.yarnpkg.com/sass/-/sass-1.89.2.tgz#a771716aeae774e2b529f72c0ff2dfd46c9de10e"
-  integrity sha512-xCmtksBKd/jdJ9Bt9p7nPKiuqrlBMBuuGkQlkhZjjQk3Ty48lv93k5Dq6OPkKt4XwxDJ7tvlfrTa1MPA9bf+QA==
+sass@^1.97.3:
+  version "1.97.3"
+  resolved "https://registry.yarnpkg.com/sass/-/sass-1.97.3.tgz#9cb59339514fa7e2aec592b9700953ac6e331ab2"
+  integrity sha512-fDz1zJpd5GycprAbu4Q2PV/RprsRtKC/0z82z0JLgdytmcq0+ujJbJ/09bPGDxCLkKY3Np5cRAOcWiVkLXJURg==
   dependencies:
     chokidar "^4.0.0"
     immutable "^5.0.2"
@@ -9986,10 +9997,10 @@ saxes@^5.0.1:
   dependencies:
     xmlchars "^2.2.0"
 
-scheduler@^0.26.0:
-  version "0.26.0"
-  resolved "https://registry.yarnpkg.com/scheduler/-/scheduler-0.26.0.tgz#4ce8a8c2a2095f13ea11bf9a445be50c555d6337"
-  integrity sha512-NlHwttCI/l5gCPR3D1nNXtWABUmBwvZpEQiD4IXSbIDq8BzLIK/7Ir5gTFSGZDUu37K5cMNp0hFtzO38sC7gWA==
+scheduler@^0.27.0:
+  version "0.27.0"
+  resolved "https://registry.yarnpkg.com/scheduler/-/scheduler-0.27.0.tgz#0c4ef82d67d1e5c1e359e8fc76d3a87f045fe5bd"
+  integrity sha512-eNv+WrVbKu1f3vbYJT/xtiF5syA5HPIMtf9IgY/nKg0sWqzAUEvqY/xm7OcZc/qafLx/iO9FgOmeSAp4v5ti/Q==
 
 schema-utils@2.7.0:
   version "2.7.0"
@@ -10051,10 +10062,15 @@ semver@^6.0.0, semver@^6.3.0, semver@^6.3.1:
   resolved "https://registry.npmjs.org/semver/-/semver-6.3.1.tgz"
   integrity sha512-BR7VvDCVHO+q2xBEWskxS6DJE1qRnb7DxzUrogb71CWoSficBxYsiAGd+Kl0mmq/MprG9yArRkyrQxTO6XjMzA==
 
-semver@^7.3.2, semver@^7.3.5, semver@^7.3.7, semver@^7.5.3, semver@^7.5.4, semver@^7.6.0:
+semver@^7.3.2, semver@^7.3.5, semver@^7.3.7, semver@^7.5.3, semver@^7.5.4:
   version "7.6.3"
   resolved "https://registry.npmjs.org/semver/-/semver-7.6.3.tgz"
   integrity sha512-oVekP1cKtI+CTDvHWYFUcMtsK/00wmAEfyqKfNdARm8u1wNVhSgaX7A8d4UuIlUI5e84iEwOhs7ZPYRmzU9U6A==
+
+semver@^7.7.3:
+  version "7.7.3"
+  resolved "https://registry.yarnpkg.com/semver/-/semver-7.7.3.tgz#4b5f4143d007633a8dc671cd0a6ef9147b8bb946"
+  integrity sha512-SdsKMrI9TdgjdweUSR9MweHA4EJ8YxHn8DFaDisvhVlUOe4BF1tLD7GAj0lIqWVl+dPb/rExr0Btby5loQm20Q==
 
 send@0.19.0:
   version "0.19.0"
@@ -10782,6 +10798,14 @@ thunky@^1.0.2:
   resolved "https://registry.npmjs.org/thunky/-/thunky-1.1.0.tgz"
   integrity sha512-eHY7nBftgThBqOyHGVN+l8gF0BucP09fMo0oO/Lb0w1OF80dJv+lDVpXG60WMQvkcxAkNybKsrEIE3ZtKGmPrA==
 
+tinyglobby@^0.2.15:
+  version "0.2.15"
+  resolved "https://registry.yarnpkg.com/tinyglobby/-/tinyglobby-0.2.15.tgz#e228dd1e638cea993d2fdb4fcd2d4602a79951c2"
+  integrity sha512-j2Zq4NyQYG5XMST4cbs02Ak8iJUdxRM0XI5QyxXuZOzKOINmWurp3smXu3y5wDcJrptwpSjgXHzIQxR0omXljQ==
+  dependencies:
+    fdir "^6.5.0"
+    picomatch "^4.0.3"
+
 tmpl@1.0.5:
   version "1.0.5"
   resolved "https://registry.npmjs.org/tmpl/-/tmpl-1.0.5.tgz"
@@ -10835,10 +10859,10 @@ tryer@^1.0.1:
   resolved "https://registry.npmjs.org/tryer/-/tryer-1.0.1.tgz"
   integrity sha512-c3zayb8/kWWpycWYg87P71E1S1ZL6b6IJxfb5fvsUgsf0S2MVGaDhDXXjDMpdCpfWXqptc+4mXwmiy1ypXqRAA==
 
-ts-api-utils@^2.1.0:
-  version "2.1.0"
-  resolved "https://registry.yarnpkg.com/ts-api-utils/-/ts-api-utils-2.1.0.tgz#595f7094e46eed364c13fd23e75f9513d29baf91"
-  integrity sha512-CUgTZL1irw8u29bzrOD/nH85jqyc74D6SshFgujOIA7osm2Rz7dYH77agkx7H4FBNxDq7Cjf+IjaX/8zwFW+ZQ==
+ts-api-utils@^2.4.0:
+  version "2.4.0"
+  resolved "https://registry.yarnpkg.com/ts-api-utils/-/ts-api-utils-2.4.0.tgz#2690579f96d2790253bdcf1ca35d569ad78f9ad8"
+  integrity sha512-3TaVTaAv2gTiMB35i3FiGJaRfwb3Pyn/j3m/bfAvGe8FB7CF6u+LMYqYlDh7reQf7UNvoTvdfAqHGmPGOSsPmA==
 
 ts-interface-checker@^0.1.9:
   version "0.1.13"
@@ -10966,19 +10990,20 @@ typedarray-to-buffer@^3.1.5:
   dependencies:
     is-typedarray "^1.0.0"
 
-typescript-eslint@^8.35.1:
-  version "8.35.1"
-  resolved "https://registry.yarnpkg.com/typescript-eslint/-/typescript-eslint-8.35.1.tgz#4ddeda5c5777a7bd86516280d8099ada06055f2f"
-  integrity sha512-xslJjFzhOmHYQzSB/QTeASAHbjmxOGEP6Coh93TXmUBFQoJ1VU35UHIDmG06Jd6taf3wqqC1ntBnCMeymy5Ovw==
+typescript-eslint@^8.54.0:
+  version "8.54.0"
+  resolved "https://registry.yarnpkg.com/typescript-eslint/-/typescript-eslint-8.54.0.tgz#f4ef3b8882a5ddc2a41968e014194c178ab23f6a"
+  integrity sha512-CKsJ+g53QpsNPqbzUsfKVgd3Lny4yKZ1pP4qN3jdMOg/sisIDLGyDMezycquXLE5JsEU0wp3dGNdzig0/fmSVQ==
   dependencies:
-    "@typescript-eslint/eslint-plugin" "8.35.1"
-    "@typescript-eslint/parser" "8.35.1"
-    "@typescript-eslint/utils" "8.35.1"
+    "@typescript-eslint/eslint-plugin" "8.54.0"
+    "@typescript-eslint/parser" "8.54.0"
+    "@typescript-eslint/typescript-estree" "8.54.0"
+    "@typescript-eslint/utils" "8.54.0"
 
-typescript@^5.8.3:
-  version "5.8.3"
-  resolved "https://registry.yarnpkg.com/typescript/-/typescript-5.8.3.tgz#92f8a3e5e3cf497356f4178c34cd65a7f5e8440e"
-  integrity sha512-p1diW6TqL9L07nNxvRMM7hMMw4c5XOo/1ibL4aAIGmSAt9slTE1Xgw5KWuof2uTOvCg9BY7ZRi+GaF+7sfgPeQ==
+typescript@^5.9.3:
+  version "5.9.3"
+  resolved "https://registry.yarnpkg.com/typescript/-/typescript-5.9.3.tgz#5b4f59e15310ab17a216f5d6cf53ee476ede670f"
+  integrity sha512-jl1vZzPDinLr9eUt3J/t7V6FgNEw9QjvBPdysz9KfQDD41fQrC2Y4vKQdiaUpFT4bXlb1RHhLpp8wtm6M5TgSw==
 
 unbox-primitive@^1.1.0:
   version "1.1.0"
